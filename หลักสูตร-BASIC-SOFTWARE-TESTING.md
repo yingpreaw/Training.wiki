@@ -35,3 +35,5 @@
 
 * เอกสารประกอบการอบรม 
 [Basic Software Testing V9.0 Interactive.pdf](https://github.com/yingpreaw/Training/files/10291703/Basic.Software.Testing.V9.0.Interactive.pdf)
+* Sheet Workshop
+[Basic Software Testing.xlsx](https://github.com/yingpreaw/Training/files/10291759/Basic.Software.Testing.xlsx)
