@@ -1,11 +1,1 @@
-Pankorneart@gmail.com
-Thanatip.attheesot@gmail.com
-arisara.sar79@gmail.com
-sharamakab@gmail.com
-earth.ezb@gmail.com
-thanradee.works@gmail.com
-kaework24@gmail.com
-panita.lkk@gmail.com
-amont.easybuy@gmail.com
-aina.phr@gmail.com
-charinrat.sor@gmail.com
+ 
