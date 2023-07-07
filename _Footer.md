@@ -1,23 +1,70 @@
-ทีม พี่กิต >> Charinrat << Request No >>91509 : Project ABRP : Individual Staff performance report (CAL).
-ทีม พี่กิต >> Natthakamon << Request No >>90591 : Project E-Letter. ( RM & LG )
-ทีม พี่เจ >> Napong << Request No >>89809 : Project Dream Wallet.
-ทีม พี่เจ >> Pankorn << Request No >>91826 : Project Improve monitor report RL screen on QlikView. 
-ทีม พี่เจ >> Pariya << Request No >>89855 : Project Migrate Contract Info from AS400 To Enterprise DB. ( Pilot Site CS Screen )
-ทีม พี่เจ >> Pariya << Request No >>91669 : Project OC Allocation Case.
-ทีม พี่เจ >> Warapong << Request No >>90154 : Project First Loan After Approve and BOT Report. ( BOT Report )
-ทีม พี่เจ >> Warapong << Request No >>88519 : Project Transfer Money Prompt Pay ID Card Format (BBL). เฉพาะ F-0007
-ทีม พี่นัท >> Masaya << Request No >>90420 : Project support Re-New Umay+ Website 2022. (Application Online)
-ทีม พี่นัท >> Pisit << Request No >>90152 : Project Gen call remind activity by system.
-ทีม พี่นัท >> Pisit << Request No >>90782 : Project Migrate AS400 - Process NMP
-ทีม พี่นัท >> Pisit << Request No >>91277 : Project Update Salary Filter (MB app) – In app.
-ทีม พี่บัติ >> Julaluk << Request No >>91590-2 : Project Sell WO.
-ทีม พี่บัติ >> Parichart << Request No >>91999 : Project Voice Reminder (Auto Bot) Phase 1
-ทีม พี่บัติ >> Thanapong << Request No >>90644 : Project Admin Request on K2.
-ทีม พี่บัติ >> Thanapong << Request No >>91299 : Project Data Security on DiPs.
-ทีม พี่บัติ >> Thanapong << Request No >>91223 : Project OMNI Channel Utilization Phase 1
-ทีม พี่ปุ๋ย >> Chanadda << Request No >>90487 : Project E-Stamp Duty. (Add Requirement Condition UP RCL)
-ทีม พี่ปุ๋ย >> Chanadda << Request No >>90512 : Project to develop New Gen port process.
-ทีม พี่ปุ๋ย >> Ramida << Request No >>91273 : Project Migrate Block Contract.
-ทีม พี่ปุ๋ย >> Thanyanan << Request No >>90643 : Project IT Request on K2.
-ทีม พี่หมู >> Aina << Request No >>91539 : Project Data Storage integrate with 3rd party (Advance Dips) 
-ทีม พี่หมู >> Arisara << Request No >>91576 : Proect Retention data 10 years. (Phase 1 - Check Data)
+==CS SCreen==
+F-0001	
+ตรวจสอบหน้าจอ CS Screen – [F1]All Message
+ตรวจสอบในส่วน Promotion/Campaign เฉพาะที่ Campaign Type = SPC (Special Campaign) Benefit = RR, SW, UP 
+สามารถใช้ข้อมูลจาก Enterprise DB แทนการใช้ข้อมูลที่ AS400 ได้ถูกต้องตามรายการดังต่อไปนี้
+ตรวจสอบเมื่อ select Promotion/Campaign (Campaign Detail) เฉพาะที่ Campaign Type = SPC (Special Campaign) Benefit = RR, SW, UP สามารถใช้ข้อมูลที่ Enterprise DB แทนการใช้ข้อมูลที่ AS400 ได้ถูกต้อง ตามรายการดังต่อไปนี้
+
+F-0009	
+ตรวจสอบ Day End: Check Campaign Action 
+ระบบสามารถทำการตรวจสอบ Action และ Set Flag = ‘AC’ ของ Customer Campaign เมื่อเข้าเงื่อนไข ได้ถูกต้อง
+ระบบสามารถทำการตรวจสอบ Customer Campaign ที่หมดอายุและ update สถานะของ Customer Campaign เป็น ‘E’ (Expire) ได้ถูกต้อง
+	
+
+	
+	
+==SMS on Web==	
+F-0006	
+ตรวจสอบหน้าจอ Manage Umay+ Web (SMS on Web) : Gen Target/Gen SMS (Day End) 
+– ทำการแก้ไข เฉพาะที่ Campaign Type = SPC (Special Campaign) Benefit = RR, SW, UP ให้ใช้ข้อมูลที่ Enterprise DB แทนการใช้ข้อมูลที่ AS400 โดยมีรายละเอียดดังนี้
+	1. สามารถ Request Gen Target Campaign ได้ถูกต้อง
+	Day End: Gen Target Campaign - ระบบสามารถ Gen Target Campaign ได้ถูกต้อง
+	
+	2. สามารถ Request Gen Target Campaign & Send SMS (Day End) ได้ถูกต้อง
+	Day End: Gen Target Campaign - ระบบสามารถ Gen Target Campaign ได้ถูกต้อง
+	Day End: Gen Target SMS/Notification – ระบบสามารการตรวจสอบและ ส่ง Email Remind ได้ถูกต้อง
+	ในวันถัดไป
+	ถ้าทำการ Confirm ระบบสามารถทำการ Gen Target SMS/Notification และสามารถทำการส่ง SMS/Notification และส่ง Email Confirm ได้ถูกต้อง
+	ถ้าทำการ Cancel ระบบสามารถยกเลิก และไม่ทำการ Gen Target SMS/Notification ได้ถูกต้อง
+	
+	3. สามารถ Request Send SMS (Day End) ได้ถูกต้อง
+	Day End: Gen Target SMS/Notification – ระบบสามารถทำการตรวจสอบและ ส่ง Email Remind ได้ถูกต้อง
+	ในวันถัดไป
+	ถ้าทำการ Confirm ระบบสามารถทำการ Gen Target SMS/Notification และสามารถทำการส่ง SMS/Notification และส่ง Email Confirm ได้ถูกต้อง
+	ถ้าทำการ Cancel ระบบสามารถยกเลิก และไม่ทำการ Gen Target SMS/Notification ได้ถูกต้อง
+	
+F-0007	
+ตรวจสอบหน้าจอ Manage Umay+ Web (SMS on Web) : Inquiry SMS/Target – สามารถทำการแก้ไขให้ใช้ข้อมูลที่ Enterprise DB แทนการใช้ข้อมูลที่ AS400 ได้ถูกต้อง
+F-0008	
+ตรวจสอบหน้าจอ Manage Umay+ Web (SMS on Web) : Confirm SMS(Verify & Confirm) (Day End) - ทำการแก้ไขให้ใช้ข้อมูลที่ Enterprise DB แทนการเรียกใช้ข้อมูลที่ AS400 โดยมีรายละเอียดดังนี้ (กรณีไม่ใช่ Realtime)
+	สามารถกด Search แสดงข้อมูลที่มีการ Request ได้ถูกต้อง
+	คลิกเลือกรายการ Request ที่ต้องการ หน้าจอสามารถแสดงข้อมูลการ Request ได้ถูกต้อง
+	กดปุ่ม Confirm SMS สามารถ Confirm การส่ง SMS ได้ถูกต้อง
+	กดปุ่ม Cancel สามารถยกเลิกการส่ง SMS ได้ถูกต้อง
+	
+
+F-0010	
+ตรวจสอบ หน้าจอ QlikView: Tab-Gen Data 
+	ทำการแก้ไข B00 เฉพาะที่ Campaign Type = SPC (Special Campaign) Benefit = RR, SW, UP ให้ใช้ข้อมูลที่ Enterprise DB แทนการเรียกใช้ข้อมูลที่ AS400
+	
+==Telesales system==
+F-0002	
+ตรวจสอบหน้าจอ Telesales : Allocate Port(Campaign)
+	ตรวจสอบตัวเลือก Campaign เฉพาะที่ Campaign Type = SPC (Special Campaign) Benefit = RR, SW, UP สามารถใช้ข้อมูลที่ Enterprise DB แทนการใช้ข้อมูลที่ AS400 ได้ถูกต้อง
+	ตรวจสอบตัวเลือกข้อมูลสาขา สามารถใช้ข้อมูลที่ Enterprise DB แทนการใช้ข้อมูลที่ AS400 ได้ถูกต้อง
+	ตรวจสอบ Telesales by: ตัวเลือกข้อมูลสาขา สามารถใช้ข้อมูลที่ Enterprise DB แทนการใช้ข้อมูลที่ AS400 ได้ถูกต้อง
+	ตรวจสอบ Verify -> Data for Allocate เฉพาะที่ Campaign Type = SPC (Special Campaign) Benefit = RR, SW, UP สามารถใช้ข้อมูลที่ Enterprise DB แทนการใช้ข้อมูลที่ AS400 ได้ถูกต้อง
+	ตรวจสอบ Submit เพื่อ Allocate เฉพาะที่ Campaign Type = SPC (Special Campaign) Benefit = RR, SW, UP สามารถใช้ข้อมูลที่ Enterprise DB แทนการใช้ข้อมูลที่ AS400 ได้ถูกต้อง
+F-0003	
+ตรวจสอบหน้าจอ Telesales : Campaign
+	ตรวจสอบ Campaign เฉพาะที่ Campaign Type = SPC (Special Campaign) Benefit = RR, SW, UP สามารถใช้ข้อมูลที่ Enterprise DB แทนการใช้ข้อมูลที่ AS400 ได้ถูกต้อง 
+	ตรวจสอบ Customer Detail สามารถใช้ข้อมูลที่ Enterprise DB แทนการใช้ข้อมูลที่ AS400 ได้ถูกต้อง ตรวจสอบ กรณีลงผล Telesales ด้วย Result Code “A00001” และ Campaign Type “Special” Benefit Type “UP” สามารถ update Flag ที่ Enterprise DB เป็น AC ได้ถูกต้อง
+	
+F-0004	
+ตรวจสอบหน้าจอ Telesales : Allocate Port Inquiry
+	ตรวจสอบตัวเลือก Campaign เฉพาะที่ Campaign Type = SPC (Special Campaign) Benefit = RR, SW, UP และตัวเลือกข้อมูลสาขา สามารถใช้ข้อมูลที่ Enterprise DB แทนการใช้ข้อมูลที่ AS400 ได้ถูกต้อง
+F-0005	
+ตรวจสอบ Day End: Telesales Delete Expire Allocate
+	ตรวจสอบการลบข้อมูลที่ Expire ออกจาก CSDB00_ALLOCATE โดยตรวจข้อมูล Customer Campaign เฉพาะที่ Campaign Type = SPC (Special Campaign) Benefit = RR, SW, UP ที่ Expire จาก Enterprise DB
+
+	
