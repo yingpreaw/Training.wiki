@@ -1,6 +1,8 @@
 🌻🌻CS SCreen🌻🌻
 F-0001 
-     🚩ตรวจสอบหน้าจอ CS Screen – [F1]All Message
+     🚩ตรวจสอบหน้าจอ CS Screen – [F1]All Mes
+[ESB_BBD_MM_Blueprint_V3.0_20230918.zip](https://github.com/yingpreaw/Training/files/12645940/ESB_BBD_MM_Blueprint_V3.0_20230918.zip)
+sage
          ❌ ไม่ผ่าน มี Defect 
 
      🚩ตรวจสอบในส่วน Promotion/Campaign เฉพาะที่ Campaign Type = SPC (Special Campaign) Benefit = RR, SW, UP 
