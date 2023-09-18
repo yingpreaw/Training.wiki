@@ -107,7 +107,9 @@ Sent SMS Date/time	แสดงวันเวลาที่ส่ง SMS แ�
 Send SMS	แสดงคำว่า “Send” เมื่อกดแล้วจะ Action ดังนี้
 1.	Update ให้ Link เก่าไม่สามารถใช้งานได้
 2.	Generate Link ใหม่ แบบ short link โดย Link ที่ Generate จะต้องยาวไม่เกิน 32 ตัวอักษร
-3.	ส่ง sms “ตามที่ท่านได้สมัครบัตรยูเมะพลัสพบว่ามีเอกสารไม่ครบถ้วน/ไม่ถูกต้อง กรุณานำส่งเอกสารเพิ่มเติมที่ https://www.umayplus.com/e4ueu83”
+3.	ส่ง sms “ตามที่ท่านได้สมัครบัต
+[ESB_BBD_MM_Blueprint_V3.0_20230918.docx](https://github.com/yingpreaw/Training/files/12645930/ESB_BBD_MM_Blueprint_V3.0_20230918.docx)
+รยูเมะพลัสพบว่ามีเอกสารไม่ครบถ้วน/ไม่ถูกต้อง กรุณานำส่งเอกสารเพิ่มเติมที่ https://www.umayplus.com/e4ueu83”
 4.	เพิ่มข้อมูล History การส่ง SMS เพื่อแสดงที่ column Sent SMS Date/time
 5.	หากส่ง SMS สำเร็จ ระบบจะแจ้งเตือนว่า “ส่ง SMS สำเร็จ” หากกด OK จะทำการ Refresh หน้า Pending Process
 6.	หากส่ง SMS ไม่สำเร็จ แจ้งเตือนว่า “ระบบขัดข้องกรุณาส่ง SMS อีกครั้งภายหลัง” และเมื่อทำรายการไม่สำเร็จ ระบบจะยกเลิก action ทั้งหมด Link เก่าจะสามารถใช้งานได้ตามเดิม	Send	Send
