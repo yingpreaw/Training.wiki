@@ -3,6 +3,19 @@
 [Course Outline - Test-Driven Development with Java and Spring Boot.docx](https://github.com/yingpreaw/Training/files/12785371/Course.Outline.-.Test-Driven.Development.with.Java.and.Spring.Boot.docx)
 [textFilter.textFilter25A4896A83E0487089E2B90C9AE57C8A.2.2.8.0.pbix.zip](https://github.com/yingpreaw/Training/files/12827737/textFilter.textFilter25A4896A83E0487089E2B90C9AE57C8A.2.2.8.0.pbix.zip)
 
+กรณี Dev แจ้งให้เปิด Server เนื่องจากมันปิดอยู่
+
+คนที่มีสิทธิ์เปิดได้คือ พี่องุ่น พี่ปุ๋ย พี่เปรี้ยว เท่านั้น
+
+ประโยคสนทนากับ Dev
+1. ให้สอบถามก่อนว่า 
+ได้มีการอนุมัติค่าใช้จ่ายแล้วหรือยัง เนื่องจากการเปิด Server ในแต่ละครั้งจะมีค่าใช้จ่าย
+ในการเปิด คิดเป็นรายชั่วโมง ทางเราจะเปิดกรณีมีการขออนุมัติค่าใช้จ่ายและ 
+Approve แล้วจากพี่ทิพย์เท่านั้น
+
+2. ถ้าทาง Dev แจ้งว่าได้ทำการขออนุมัติและแอพพรูฟ ค่าใช้จ่ายจากพี่ทิพย์แล้ว
+ให้ส่งอีเมลล์ ให้ทาง UAT และพวกพี่ๆ3คน เพื่อที่จะเปิดให้ได้เลย
+
 
 96785500
 27208193
