@@ -17,6 +17,9 @@ Approve แล้วจากพี่ทิพย์เท่านั้น
 ให้ส่งอีเมลล์ ให้ทาง UAT และพวกพี่ๆ3คน เพื่อที่จะเปิดให้ได้เลย
 
 
+BP Confirm : ทดสอบเฉพาะ Browser Chrome 
+ไม่ทดสอบ Browser Edge / Firefox
+และไม่ทดสอบใน (Tablet :Browser Chrome) 
 96785500
 27208193
 50127206
