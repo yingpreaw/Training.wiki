@@ -3,6 +3,13 @@
 [Course Outline - Test-Driven Development with Java and Spring Boot.docx](https://github.com/yingpreaw/Training/files/12785371/Course.Outline.-.Test-Driven.Development.with.Java.and.Spring.Boot.docx)
 [textFilter.textFilter25A4896A83E0487089E2B90C9AE57C8A.2.2.8.0.pbix.zip](https://github.com/yingpreaw/Training/files/12827737/textFilter.textFilter25A4896A83E0487089E2B90C9AE57C8A.2.2.8.0.pbix.zip)
 
+1.	System landscape SAP
+2.	Connectivity 
+3.	Application Interface Concept 
+4.	Encrypted Concept
+5.	User Access (SAML 2.0)
+6.	Security – fire wall / support procedure and package
+
 กรณี Dev แจ้งให้เปิด Server เนื่องจากมันปิดอยู่
 
 คนที่มีสิทธิ์เปิดได้คือ พี่องุ่น พี่ปุ๋ย พี่เปรี้ยว เท่านั้น
