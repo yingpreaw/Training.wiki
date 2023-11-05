@@ -1,20 +1,51 @@
-Welcome to the Training wiki!
+แบบทดสอบเรื่องข้อบังคับความมั่นคงปลอดภัยสารสนเทศ IT Awareness Test
+1.ง. ถูกทุกข้อ
+2.ง. ถูกทุกข้อ
+3.ง. กรอกข้อมูลส่วนตัว หรือใช้ Email บริษัท เพื่อสมัครเว็บไซต์ที่มีความเสี่ยง
+4.ก. โทรแจ้ง IT Helpdesk พร้อมทั้งส่งEmail เพื่อตรวจสอบและรอคำแนะนำขั้นถัดไป
+5.ง. ถูกทุกข้อ
+6.ก. ใช้เพื่อสมัครบริการส่วนบุคคล
+7.ง. ส่งข้อมูลส่วนบุคคลของลูกค้า โดยไม่ได้รับการอนุมัติจากหัวหน้างาน
+8.ง. ถูกทุกข้อ
+9.ค.รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร และต้องยากต่อการจดจำสำหรับผู้อื่น
+10.ง. E@syL0v3
+11.ก. 60 วัน
+12.ค. พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล
+13.ข. เข้ารหัสไฟล์ทุกครั้งที่ต้องติดต่อกับบุคคลภายนอก
+14.ข. เลขทะเบียนบริษัทฯ / ข้อมูลนิติบุคคล
+15.ง. ถูกทุกข้อ
+16.ก. ล๊อคหน้าจอคอมพิวเตอร์ (lock screen) ทุกครั้ง เมื่อไม่อยู่โต๊ะ
+17.ค. สมชาย  กรอกข้อมูลธนาคารของตัวเองในลิงค์ที่บอกว่าจะได้รับเงิน
+18.ง. ถูกทุกข้อ
+19.ก. ฟิชชิ่ง (Phishing)
+20.ง. ถูกทุกข้อ
 
-
-[91576_RetentionData10Years_ApplicationDiagram_V1.zip
-[ESB_BBD_MM_Blueprint_V3.0_20230918.docx](https://github.com/yingpreaw/Training/files/12645949/ESB_BBD_MM_Blueprint_V3.0_20230918.docx)
-](https://github.com/yingpreaw/Training/files/11865292/91576_RetentionData10Years_ApplicationDiagram_V1.zip)
-
-SELECT DISTINCT a.*, b.*, c.*, d.*, e.*
-FROM CustomerDB01.CustomerInfo.CustomerGeneral a
-JOIN BusinessDB01.DreamPlus.CustomerMap b on a.CISNumber = b.CSN
-JOIN BusinessDB01.ContractInfo.ContractCardRL c on a.ID = c.CustID
-JOIN BusinessDB01.ContractInfo.ContractGeneral d on c.CustID = d.CustID
-JOIN BusinessDB01.ContractInfo.ContractMovement e on d.CustID = e.CustID
-where b.csn LIKE '66%'
-and b.csn = '66000863'
-and DreamPlusNumber IS NOT NULL
---and CustNo != '0'
-and d.BranchID in ('1','932')
---ORDER BY CSN DESC;
-ORDER BY CSN asc;
+--------
+1.Low
+2.ไม่มีสิทธิ์
+3.ไม่ใช่
+4.ไม่มีสิทธิ์
+5.ใช่
+6.มีสิทธิ์เข้าได้ทุกเว็บไซด์ ภายใต้นโยบายของบริษัทฯ
+7.ใช่
+8.มีสิทธิ์ใช้งาน E-mail เฉพาะภายในบริษัทฯเท่านั้น
+9.ไม่ใช่
+10.ใช่
+11.ใช่
+-----
+Did You Know #2
+1.B: UCEP
+2.C :  72 ชั่วโมง
+3.A :  บัตรประชาชน
+4.C :  สวัสดิการเงินช่วยเหลืออุปสมบท  
+5.A :  ถูกต้อง
+6.C :  สามารถใช้ได้ทั้ง สำเนาการ์ดแต่งงาน หรือ สำเนาทะเบียนสมรส
+7.A :  1,000 บาท
+8.B :  ใช้สิทธิ์เบิกได้ทั้ง 2 ท่าน และสามารถใช้สิทธิ์เพียง 1 ครั้งตลอดอายุการเป็นพนักงาน
+9.C :  บิดา มารดา คู่สมรส และบุตรของพนักงาน เสียชีวิต
+10.A :  15 ครั้ง ต่อปีกรมธรรม์
+11.B :  ไม่ต้องนำส่ง แต่ต้องเก็บเอกสารไว้  1 ปี
+12.B :  เกิน 4,000 บาท
+13.C :  เกิน 30,000 บาท
+14.A :  Expense System / Expense Group : EG004 / Project Code : CT1999
+15.B :  ใบเสร็จรับเงินเป็นสำเนา
