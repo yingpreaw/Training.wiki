@@ -1,4 +1,3 @@
-[Task Meeting] ทุกวันพุธ เวลา 17.00 น. - 18.00 น. ขอนัดประชุม เพื่อ Follow Up  Progressive & Issue & Other ของ Project ==> สำหรับ Hi-Sun
+Path Center ที่เกี่ยวกับ Project Hi-Sun ที่ใช้งานร่วมกัน ระหว่าง Team Developer + Team	\\siam-data-01\APPL_DEV$\Migrate_HISUN
 
-Zoom ID :  407 168 5279
-Password : 4321
+
