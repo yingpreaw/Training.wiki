@@ -1,32 +1,28 @@
-66070191 Feedback gen port Call 1-2. (UAT.Amonthep / ITAS.Atichart)
-66050097 Request to improve photos from “Personal data”  (UAT.Arisara / ITAS.Pattama)
-91953 Project IL Mobile Application (UAT.Chanadda,UAT.Laddawan / ITAS.Phongsakorn)
-66060280 Feedback Power BI Report (Individual, Delinquency) (UAT.Charinrat / ITAS.Kaj)
-66090144 Digital Experience Monitoring (DEM). (UAT.Charinrat / ITAS.Kachen)
-Project Migrate Process Apply RL. (UAT.Kittiya / ITAS.Manop)
-66050014-4 Campaign DB > Gen Data Phase II (UAT.Masaya / ITAS.Phonchanya )
-Project Migrate CS Screen. (UAT.Napong / ITAS.Weeraya)
-66050102 Develop system to resend check e-NCB for NDID case  RL screen. (UAT.Napong / ITAS.Thitima)
-Project Mobile Customer (UAT.Napong / ITAS.Anusorn)
-66080233-2 patching Customer Data NCB Yearly. (UAT.Narusapa / ITAS.Seetala)
-Project ROPA, DSAR (UAT.Narusapa /ITAS.pisan )
-66080233-3 Request patching Customer Data NCB Yearly. (Fix Patch 66080233) (UAT.Narusapa / ITAS.Wanwimon)
-66110036 Reqeust to patch data for OA Screen.  (UAT.Narusapa / ITAS.Nithad)
-66090038 Fix issue penalty and fee incoreect in process new gen letter RM, LG.  (UAT.Natthakamon / ITAS.Padungsak)
-66100223 Project Migrate NCB data and letter of Monthly + Yearly. (UAT.Natthakamon / ITAS.Thepmontree)
-Project Call Remind by Channel. (UAT.Parichart / ITAS.Nithad)
-66100157 Request to patch cancel RC 2 Contracts. (UAT.Pariya / ITAS.Naphasanum)
-Project Customer Request. (UAT.Pariya / ITAS.Jeeraphon)
-66100179-2 Feedback Improve RL Application Online Full form for NDID Phase I. (Smart Entry) (UAT.Peeravich / ITAS.Jeeraphon)
-66070260 Request to improve Full Form Application Online for support case NDID. (UAT.Peeravich,Napong / ITAS.Jeeraphon)
-66100133 Request IT for UAT support Bill payment via Paotang Application (KTB). (UAT.Pisit / ITAS.Naphasanun)
-66100038 Project downsize datacenter. (UAT.Pisit,UAT.Yuvapee / ITAS.Naphasanum)
-66080151 Requesy to revise and improve “ Errors of OT & Time attendance in Self Service System”. (UAT.Piyachat / ITAS.Amornthep)
-90420-13 Project support Re-New Umay+ Website 2022. (Phase 2 - Revise Requirement) (UAT.Ratchanon / ITAS.Anchana)
-90420-14 Project support Re-New Umay+ Website 2022. (Phase 2 - Revise Requirement) (UAT.Ratchanon / ITAS.Anchana)
-91223-3 Project OMNI Channel - Phase 2 (UAT.Thanapong / ITAS.Patthanarat)
-66090219 Change New Flow Chatbot with Webchat (Umay+ Application) and WebChat (Umay+ website (UAT.Thanapong / ITAS.Phumpat)
-Project Migrate Call Screen. (UAT.Thanapong,UAT.Pirichart / ITAS.Weeraya)
-66060112 Project Digital Channel : Transform Branch Operation Function to Branch Tablet. (UAT.Thanyanan,UAT.Laddawan,UAT.Kittiya / ITAS.Phongsakorn)
-66060228 Request revise sender name "Umay+" same as Umay+ logo. (UAT.Yuvapee / ITAS.Pattanan)
-66050028-2 Project Migrate Accounting Report. (Phase II) (UAT.Yuvapee / ITAS.Siriphon)
+==CS Screen ==
+DF-0126
+DF-0129
+
+==Tablet==
+DF-0013
+DF-0102
+DF-0117
+DF-0120
+DF-0140
+DF-0141
+DF-0142
+DF-0143
+DF-0144
+[Supplier Invoice Import.zip](https://github.com/yingpreaw/Training/files/13405780/Supplier.Invoice.Import.zip)
+
+DF-0145
+DF-0146
+DF-0147
+
+==RL Screen==
+DF-0114
+DF-0130
+DF-0131
+DF-0134
+DF-0136
+DF-0139
+DF-0121
