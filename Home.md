@@ -3,6 +3,8 @@ DF-0126
 DF-0129
 
 ==Tablet==
+![500429](https://github.com/yingpreaw/Training/assets/117055745/efb73074-c428-4f87-a969-98fb6a763f65)
+
 DF-0013
 DF-0102
 DF-0117
