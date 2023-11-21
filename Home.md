@@ -1,30 +1,11 @@
-==CS Screen ==
-DF-0126
-DF-0129
-
-==Tablet==
-![500429](https://github.com/yingpreaw/Training/assets/117055745/efb73074-c428-4f87-a969-98fb6a763f65)
-
-DF-0013
-DF-0102
-DF-0117
-DF-0120
-DF-0140
-DF-0141
-DF-0142
-DF-0143
-DF-0144
-[Supplier Invoice Import.zip](https://github.com/yingpreaw/Training/files/13405780/Supplier.Invoice.Import.zip)
-
-DF-0145
-DF-0146
-DF-0147
-
-==RL Screen==
-DF-0114
-DF-0130
-DF-0131
-DF-0134
-DF-0136
-DF-0139
-DF-0121
+_________________________________________________
+Server  Name	       OLD         NEW
+_________________________________________________
+ITUAT-AWAPI-01	|192.168.230.207	|172.26.230.241
+ITUAT-CDBM-01	|192.168.230.203	|172.26.230.70
+ITUAT-CDBS-01	|192.168.230.202	|172.26.230.231
+ITUAT-CLA-01	|192.168.230.208	|172.26.230.57
+ITUAT-CLA-05	|192.168.230.201	|172.26.230.61
+ITUAT-EWAPI-02	|192.168.230.204	|172.26.230.46
+ITUAT-WAPI-03	|192.168.230.200	|172.26.230.184
+ITUAT-WPXY-01	|192.168.252.37	    |172.26.229.37
