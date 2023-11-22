@@ -1,4 +1,6 @@
-UT-FIN-204	การชำระค่าสินค้าและบริการ-ในประเทศ (Outgoing Payment Process)
+UT-FIN-204	การชำระค่าสินค้าและบริการ-ในประเทศ (Outgoing Payment
+[ESB_TTT_Schedule_V1.0_20231122_UAT Accept.xlsx](https://github.com/yingpreaw/Training/files/13439659/ESB_TTT_Schedule_V1.0_20231122_UAT.Accept.xlsx)
+ Process)
 UT-FIN-205	การชำระค่าสินค้าและบริการ-ต่างประเทศ (Outgoing Payment Process)
 UT-FIN-305	รายงานภาษี และ หัก ณที่จ่าย (VAT & WHT Report)
 UT-FIN-206	การจัดทำหนังสือรับรองหักภาษี ณ ที่จ่าย (Withholding tax certificate Process)
