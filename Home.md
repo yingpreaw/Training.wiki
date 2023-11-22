@@ -1,3 +1,83 @@
+UT-FIN-204	การชำระค่าสินค้าและบริการ-ในประเทศ (Outgoing Payment Process)
+UT-FIN-205	การชำระค่าสินค้าและบริการ-ต่างประเทศ (Outgoing Payment Process)
+UT-FIN-305	รายงานภาษี และ หัก ณที่จ่าย (VAT & WHT Report)
+UT-FIN-206	การจัดทำหนังสือรับรองหักภาษี ณ ที่จ่าย (Withholding tax certificate Process)
+UT-FIN-207	การจัดทำรายงานภาษีหัก ณ ที่จ่าย (Withholding tax certificate Process)
+UT-FIN-231	การปิดบัญชีภาษี (Tax account Closing Process)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 _________________________________________________
 Server  Name	       OLD         NEW
 _________________________________________________
