@@ -3,6 +3,7 @@
 ท่านใดที่ไม่สามารถเข้าร่วมกิจกรรมได้  พร้อมเหตุผล ภายในวันจันทร์นี้ (27/11/66) คะ
 
 หากไม่ได้รับการแจ้ง ถือว่าท่านเข้าร่วมกิจกรรมนี้นะคะ
+[registor.xlsx](https://github.com/yingpreaw/Training/files/13470649/registor.xlsx)
+
 
       
-[registor.xlsx](https://github.com/yingpreaw/Training/files/13470571/registor.xlsx)
