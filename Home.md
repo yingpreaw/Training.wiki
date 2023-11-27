@@ -5,3 +5,4 @@
 หากไม่ได้รับการแจ้ง ถือว่าท่านเข้าร่วมกิจกรรมนี้นะคะ
 
       
+[registor.xlsx](https://github.com/yingpreaw/Training/files/13470571/registor.xlsx)
