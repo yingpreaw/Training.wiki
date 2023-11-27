@@ -1,9 +1,1 @@
-เรียน  ทุกท่าน
-ขอสำรวจ IT Activity ที่จะจัดขึ้นในวันเสาร์ที่ 16 ธันวาคม 2566 นี้คะ
-ท่านใดที่ไม่สามารถเข้าร่วมกิจกรรมได้  พร้อมเหตุผล ภายในวันจันทร์นี้ (27/11/66) คะ
-
-หากไม่ได้รับการแจ้ง ถือว่าท่านเข้าร่วมกิจกรรมนี้นะคะ
-[registor.xlsx](https://github.com/yingpreaw/Training/files/13470649/registor.xlsx)
-
-
-      
+[registor.xlsx](https://github.com/yingpreaw/Training/files/13470663/registor.xlsx)
