@@ -13,3 +13,22 @@
 
 🗓 พบกันวันพุธที่ 13 ธันวาคม 2566
 🕙 เวลา 14:00 - 15:30 น.
+
+ITUAT-CSMS-01🔥Core SMS
+ITUAT-DBM-01🔥MySQL : Login Center
+ITUAT-DBO-01🔥Oracel DB : Intranet
+ITUAT-DBS-01🔥SQL DB : Mobile Customer 
+ITUAT-GSMS-03🔥SMS Gateway
+ITUAT-INET-10🔥Web Application : Portal Login, Login Center
+ITUAT-INTRA-08🔥Web Application : Call creen
+ITUAT-INTRA-21🔥Web Application : Intranet
+ITUAT-INTRA-30🔥Web Application : Self Service
+ITUAT-INTRA-35🔥Web Application : CS Screen
+ITUAT-MWS-02🔥API Gatway (Mobile Customer)
+ITUAT-OCM-01🔥File Server :Document Application (Mobile, Barcode)
+UAT-DC-02🔥DC
+UAT-DC-03🔥DC
+UAT-FILE-01🔥Share File 
+UAT-INTRA-03🔥Web Application : Check NCB, IL, RL, Cust Request
+UAT-MAIL-03🔥Mail 03
+
