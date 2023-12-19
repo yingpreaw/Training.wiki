@@ -1,7 +1,11 @@
 🔥🔥ITIPUAT1🔥🔥 7 คน
 เกตุ
 เจ
+[Test case asset.xlsx](https://github.com/yingpreaw/Training/files/13712315/Test.case.asset.xlsx)
+
 นัท 
+[Test Case TFRS16.xlsx](https://github.com/yingpreaw/Training/files/13712314/Test.Case.TFRS16.xlsx)
+
 น้ำตาล
 บัต
 หมู
