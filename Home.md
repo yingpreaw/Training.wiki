@@ -57,3 +57,150 @@ TS-0006	ตรวจสอบข้อมูลบนระบบ AS400 ใน�
 อัยย์น่า
 อาย
 เอ๊ะ
+
+Functional No	Description		
+F-0001	ตรวจสอบการแสดงผล Menu สอบถามข้อมูลและกรอกใบสมัคร ที่ทำการปรับปรุงบน Mobile Application Staff ดังนี้		
+	1.     ตรวจสอบการแสดงผลของปุ่ม “สมัครบัตร” ในหน้าจอสถานะลูกค้า		
+	2.     ตรวจสอบเมื่อกดที่ปุ่ม “สมัครบัตร” แล้ว ระบบจะนำไปสู่หน้าจอ “กรอกใบสมัคร” และ Auto Fill ข้อมูลที่หน้า “กรอกใบสมัคร” เฉพาะกรณีที่มีการอ่านบัตรจากหน้าสถานะลูกค้า		
+	-       ID no		
+	-       First name (ชื่อภาษาไทย)		
+	-       Surname (นามสกุลภาษาไทย)		
+	-       Birth date		
+	-       Id Card Expiry date		
+	3.     ตรวจสอบเมื่อกดที่ปุ่ม “บันทึกข้อมูลเอกสาร” แล้ว ระบบจะแสดง Popup สำหรับยืนยันการ Merge card 		
+	โดยมีเงื่อนไขของ Popup ดังนี้		
+	-       กรณีกดที่ปุ่ม “ยืนยัน” ระบบจะแสดง Popup “ทำรายการสำเร็จ” แล้วจึงแสดงหน้า ถ่ายรูปส่งเอกสาร”		
+	-       กรณีกดที่ปุ่ม “กลับ” ระบบจะ Redirect ไปสู่หน้า “กรอกใบสมัคร” 		
+			
+F-0002	ตรวจสอบการเพิ่มฟังก์ชัน Preview all document บนหน้า “เพิ่มเอกสาร” 		
+	-       เมื่อกดปุ่ม “บันทึกข้อมูลเอกสาร” ระบบจะแสดงหน้า Preview all ภาพเอกสารทั้งหมดที่พนักงานถ่าย และอัปโหลดไว้ที่ฟิลด์เอกสาร โดยเรียงจาก ก่อน ไป หลัง โดยเรียงลำดับดังนี้		
+	·         Form-CL-058		
+	·         Form MGM 		
+	·         ใบสมัคร Online		
+	·         Consent NCB		
+	·         ID		
+	·         Consent A4		
+	·         Credit Model		
+	·         สลิปหรือหนังสือรับรองเงินเดือน		
+	·         เอกสารแสดงรายได้		
+	·         เอกสารแสดงรายได้		
+	·         เอกสารแสดงรายได้		
+	·         Consent Auto pay 		
+	·         Consent Auto pay		
+	·         หน้า Bookbank		
+	-       สามารถ Swipe ขวาซ้าย เพื่อเปลี่ยนหน้าเอกสารได้		
+	-       เมื่อกดปุ่ม Back ระบบจะกลับไปยังหน้า “เพิ่มเอกสาร” โดยเอกสารที่ถ่ายภาพไว้ยังคงแสดงอยู่ตามเดิม 		
+	-       เมื่อกดปุ่ม Next ระบบจะแสดง Pop up ยืนยันการตรวจสอบเครดิตบูโร 		
+	-       ปุ่ม Next จะยังไม่สามารถกดได้ หาก Swipe ไปไม่ถึงหน้าสุดท้าย 		
+F-0003	ตรวจสอบการแสดงผล NCB Status ของลูกค้า ที่ Menu “ติดตามผล” >> Submenu “สถานะลูกค้า” เมื่อ Inquiry case ด้วยการกรอก ID No. หรือ เลือก วัน/เดือน/พ.ศ. ของเคสลูกค้าบน Mobile Application for Staff”  		
+	ตรวจสอบส่วนของหน้าจอ Menu “ติดตามผล” >> Submenu “สถานะลูกค้า” หลังกดเพื่อดูรายละเอียดย่อยของลูกค้า		
+			
+	โดยเงื่อนไขการแสดงผลของ NCB Status แต่ละสถานะ ระบบจะแสดง Status ล่าสุดเสมอ 		
+	และมีสถานะทั้งหมดที่แสดง มีดังนี้		
+	·         แสดง “-” กรณี ยังไม่ได้ตรวจสอบเครดิตบูโร		
+	·         แสดง “Pass” กรณีผ่านเงื่อนไขเครดิตบูโร		
+	·         แสดง “Not found” กรณีตรวจสอบไม่พบเครดิต		
+	·         แสดง “Cannot check” กรณีไม่สามารถตรวจสอบเครดิตบูโรได้ 		
+	*อาจจะเกิดจากความผิดพลาดของระบบ ต้องดำเนินการตรวจสอบอีกครั้ง		
+	·         แสดง “IL3” กรณีลูกค้ามีประวัติการผ่อนชาระไม่ดีจากสถาบันการเงินอื่น ๆ เช่น ธนาคาร, สถาบันการเงิน (NCB)		
+	·         แสดง “BL3” กรณี Black list เนื่องจากไม่ผ่านเครดิตบูโร		
+	ตรวจสอบส่วนของ Confirm Document Complete ดังนี้		
+	1.     ตรวจสอบหลังกด“บันทึกข้อมูลเอกสาร” จาก Menu ติดตามผล และ Menu กรอกใบสมัคร แล้ว จะต้องแสดง Popup : Have consent (Yes/No) และตรวจสอบเงื่อนไขของการกดปุ่ม ดังนี้		
+	-       กรณีกดที่ปุ่ม Yes : ระบบจะแสดง Popup confirm case และระบบจะจัดเก็บข้อมูลการบันทึกผลการกดปุ่มไว้ให้ และรอดำเนินการ เพื่อรอส่งไปตรวจสอบ Credit Bureau 		
+	-       กรณีกดที่ปุ่ม No : ระบบจะแสดง Popup confirm case และระบบจะจัดเก็บข้อมูลการบันทึกผลการกดปุ่มไว้ให้ และรอดำเนินการขั้นตอนถัดไป เพื่อรอ Allocate 		
+			
+	2.     ตรวจสอบหลังจากกดปุ่ม Popup Have consent (Yes/No) แล้วระบบจะแสดง Popup ยืนยัน Send case และตรวจสอบเงื่อนไขของการกดปุ่ม ดังนี้		
+	1.     กรณีกดที่ปุ่ม Yes : ระบบส่งเคสไปตรวจสอบ Internal Criteria 		
+	1.1.  หากผ่าน พนักงานเลือก Yes ในขั้นตอน “Have Consent Yes/No” ระบบจะทำการตรวจสอบผล DOPA ตามเคส ต่อไปนี้		
+	-       ถ้าสถานะ DOPA “A” ระบบส่งเคสไปตรวจสอบ Credit Bureau		
+	a.     กรณี Status “Pass, Not found, Cannot check” ระบบจะ Auto Allocate ไปยัง RL Screen ที่เมนู Recheck Key in Step1		
+	b.     กรณี Status “IL3, BL3” ระบบจะ Auto Reject และส่ง SMS แจ้งลูกค้าหลังออกผล 30 นาที จากนั้นจะ Allocate case ไปยัง Change Customer Data System สำหรับ Key Address for reject letter. (IL3, BL3)		
+	-       ถ้าสถานะ DOPA “B/C” ระบบจะ Auto Reject และส่ง SMS แจ้งลูกค้าหลังออกผล 30 นาที		
+	-       ถ้าสถานะ DOPA “-/D/98/99” ระบบจะ Auto Allocate ไปยัง RL Screen ที่เมนู Recheck Key in Step1		
+	1.2.  หากผ่าน พนักงานเลือก No ในขั้นตอน “Have Consent Yes/No” ระบบจะทำการตรวจสอบผล DOPA ตามเคส ต่อไปนี้		
+	-       ถ้าสถานะ DOPA “-/A/D/98/99” ระบบจะ Auto Allocate ไปยัง RL Screen ที่เมนู Recheck Key in Step1		
+	-       ถ้าสถานะ DOPA “B/C” ระบบจะ Auto Reject และส่ง SMS แจ้งลูกค้าหลังออกผล 30 นาที		
+	1.3.  หากไม่ผ่าน ระบบจะ Auto Reject และส่ง SMS แจ้งลูกค้าหลังออกผล 30 นาที		
+	2.     กรณีกดที่ปุ่ม No : ระบบจะ Redirect กลับไปที่หน้า Menu “ติดตามผล”		
+	หมายเหตุ :		
+	-       ระบบส่งเคสไปตรวจสอบ Internal Criteria หรือ Credit Bureau เมื่อเลือก Yes ที่ Pop up “Sent case to Boten Yes/No” เท่านั้น		
+	-       ในกรณี Pending case ที่ลงผลโดย OC บน RL Screen เมื่อพนักงานทาการส่งเอกสารเพิ่มเติมผ่าน MB Staff ระบบยัง Allocate มาที่เมนูที่ทาการ Pending ไว้ โดยข้าม step pop up “Have Consent Yes/No” และการตรวจอบ Credit Bureau		
+			
+F-0004	-       ตรวจสอบส่วนของเมนู “Inquiry Reject by NCB for Send Reject Letter” ดังนี้		
+	โดยตรวจสอบ Change Customer Data System ดังนี้		
+	1.     ตรวจสอบ Inquiry Type “MB Staff” ว่าต้องสามารถใช้งานได้ และเมื่อพนักงานเลือก Type “MB Staff” แล้วกด “Find Data” ระบบมีการแสดงเคส IL3 และ BL3 ทั้งหมดที่ถูกส่งมาจาก MB Staff 		
+	และตรวจสอบเงื่อนไขความสัมพันธ์ของ Type อื่น ที่ใช้งานบนระบบปัจจุบัน ดังนี้		
+	-       Select Date : ทำการเลือก Result date จาก From date – To date (ย้อนหลังได้ไม่เกิน 90 วัน)		
+	-       Business : แสดง Business RL และ IL เพื่อใช้ในการค้นหาข้อมูล		
+	-       Type : สามารถเลือก By branch / Boten ได้		
+	-       Branch : แสดง Branch ของ Business ที่เลือกเพื่อใช้ในการค้นหาข้อมูล		
+	-       Ship to Address : เลือก Have address / Not Have address / ALL		
+	o    Have address : แสดงรายการที่มีข้อมูลที่อยู่		
+	o    Not Have address : แสดงรายการที่ไม่มีข้อมูลที่อยู่		
+	o    ALL : แสดงรายการที่มีข้อมูล และไม่มีข้อมูลที่อยู่		
+	-       กด “Find Data” ระบบจะแสดงข้อมูลดังเคสดังกล่าว		
+	หมายเหตุ : เมื่อเลือก Type MB Staff และเงื่อนไขอื่น ๆ จะต้องแสดงผลเคสที่ถูกส่งจาก MB Staff ตามเงื่อนไขที่เลือกเพิ่มเติมนั้น ๆ		
+	2.     ตรวจสอบ Link ข้อมูล Pop up “Key Ship to Address” บน Column “Ship to” เมื่อกด Link แล้ว ระบบจะแสดงหน้าต่าง Key address for reject letter และ Auto fill ข้อมูล รวมถึงแสดงเคสดังกล่าว โดยข้อมูลลูกค้าที่ Auto Fill ข้อมูล มีดังนี้		
+	-       Application No (13 Digit ไม่มี Branch Code แสดงด้านหน้า)		
+	-       ID No		
+	-       Name – Surname		
+	-       View Doc. (แสดงเอกสารลูกค้าทั้งหมดจนถึง Process การออกผล Reject)		
+	รวมถึงแสดงผลตามเงื่อนไขของ Column “Ship to” แต่ละประเภท ดังนี้หรือไม่		
+	-       “KEY” แสดงผลกรณี เคสดังกล่าวไม่ได้ Key Ship to 		
+	-       “H” แสดงเมื่อ Key Address แล้ว เลือก Ship to Home 		
+	-       “O” แสดงเมื่อ Key Address แล้ว เลือก Ship to Office		
+	3.     ตรวจสอบการแสดงผล [Column: Desc]: ที่แสดงผลคำอธิบายของ Column Ship to โดยต้องแสดงผลให้สัมพันธ์กันดังนี้		
+	-       “KEY” แสดงผลเป็น “KEY”		
+	-       “H” แสดงผลเป็น “Home”		
+	-       “O” แสดงผลเป็น “Office”		
+	4.     ตรวจสอบการแสดงผล [Column: Reject by]: ที่แสดงผล USER ที่ทำเคส รายละเอียดดังนี้		
+	-       กรณี Reject ที่ Step Key in แสดงผล USER ที่ Login RL Screen		
+	-       กรณี Auto Reject ที่ Step Send case via MB Staff แสดงผล USER ที่ Log in MB Staff		
+			
+	5.     ตรวจสอบ Authorize OC (สำหรับส่วนที่เพิ่ม ตามบรรทัดที่มีการ Mark ตัวหนังสือสีน้ำเงิน) : ต้องสามารถเข้าใช้งานได้ทุกเมนูของระบบ Change Customer data System		
+	 		
+			
+	6.     ตรวจสอบส่วนของ Key Address for Reject Letter ที่มีการเพิ่มเติมและปรับปรุง ดังนี้		
+	1.     ตรวจสอบเมื่อกดที่ Link จากหน้า Inquiry Reject by NCB for Send Reject Letter แล้วระบบจะ Auto fill ข้อมูลของเคสดังกล่าวให้อัตโนมัติ โดยข้อมูลที่ Auto Fill มีดังนี้		
+	-       Application No (13 Digit ไม่มี Branch แสดงด้านหน้า)		
+	-       ID No		
+	-       Name – Surname		
+	-       View Doc. (แสดงเอกสารลูกค้าทั้งหมดจนถึง Process การออกผล Reject)		
+	2.     ตรวจสอบเมื่อกดที่ปุ่ม Find Data จะแสดงรายละเอียด Auto Fill ของเคสนั้น ๆ ทั้งหมด		
+			
+F-0005	ตรวจสอบการพัฒนา RL Screen ดังนี้		
+	-       ตรวจสอบที่เมนู “Recheck Key in Step1” โดยต้องแสดงผลการตรวจสอบ “Credit Bureau” 		
+			
+	และตรวจสอบการแสดงสถานะทั้งหมด ตามเงื่อนไขของสถานะ ดังนี้		
+	-       ถ้าแสดง “Pass” กรณีผ่านเงื่อนไขเครดิตบูโร		
+	-       ถ้าแสดง “Not found” กรณีตรวจสอบไม่พบเครดิต		
+	-       ถ้าแสดง “Cannot check” กรณีไม่สามารถตรวจสอบเครดิตบูโรได้ *อาจจะเกิดจากความผิดพลาดของระบบ ต้องดาเนินการตรวจสอบอีกครั้ง		
+	-       ถ้าแสดง “-” กรณี ยังไม่ได้ตรวจสอบเครดิตบูโร		
+	ตรวจสอบกรณีแสดงสถานะ “–“ (ยังไม่ผ่านการตรวจสอบ Credit Bureau) เมื่อกดปุ่ม “Confirm” ระบบแสดง Pop up “Have Consent Yes/No”		
+	-       หากเลือก Yes เอกสาร Consent สมบูรณ์ ระบบส่งข้อมูลตรวจสอบ Credit Bureau		
+	-       หากเลือก No เอกสาร Consent ไม่สมบูรณ์ ระบบ Auto Pending PD11 “Incomplete Consent Letter”		
+			
+	ตรวจสอบกรณีแสดงสถานะ “Cannot check” เมื่อกดปุ่ม “Confirm” ระบบ Pop up “Confirm Resent Bureau”		
+	-       หากเลือก Confirm ระบบส่งเคสตรวจสอบ Credit Bureau		
+	-       หากเลือก Cancel ระบบปิด pop up และแสดงหน้าเดิม		
+	ตรวจสอบกรณีแสดงสถานะ Pass หรือ Not found (ผ่านการตรวจสอบ Credit Bureau แล้ว) 		
+	-       เมื่อกดปุ่ม “Confirm” ระบบแสดง Pop up “Send Document Complete Yes/No” ซึ่งระบบจะ Skip Process เมื่อเคสผ่านการตรวจสอบ Credit Bureau แล้ว		
+F-0006	ตรวจสอบการพัฒนา CS Screen ในส่วนของ “BR Result Report” ดังนี้		
+	-       ตรวจสอบการแสดงผลเคส Auto Reject case IL3,BL3 จากขั้นตอนการส่งเคสผ่าน MB Staff 		
+			
+	-       ตรวจสอบการแสดงผลของ [Column App no.]: โดยต้องแสดงผล Application no. ครบ 13 Digit และไม่มี Branch แสดงด้านหน้า		
+	-       ตรวจสอบการแสดงผลของ [Column User]: โดยต้องแสดง USER ที่ทำเคส ตามรายละเอียดดังนี้		
+	1.     กรณี Reject ที่ Step Key in แสดงผล USER ที่ Login RL Screen		
+	2.     กรณี Auto Reject ที่ Step Send case via MB Staff แสดงผล USER ที่ Log in MB Staff		
+F-0007	ตรวจสอบหน้า Report Reconcile ดังนี้		
+	1.     ตรวจสอบว่ามีการแสดงผล [Column Status] สำหรับ Application Status (Auto Reject) 		
+	2.     ตรวจสอบว่ามีการแสดงผล [Column Summary Data] สำหรับ Summary Data (Auto Reject … Case(S)) 		
+			
+F-0008	ตรวจสอบการแสดงผลของหน้าจอ เมนู “กรอกใบสมัคร” ส่วนของ Radio button จำนวนพนักงานที่ออก Activity ว่าแสดงผลตามเงื่อนไข ดังนี้		
+	1.     กรณีเลือก 1 : ระบบ record “1” บน QV Report Field “MS20.No_of_Activity_Staff”.		
+	2.     กรณีเลือก 2 : ระบบ record “2” บน QV Report Field “MS20.No_of_Activity_Staff”.		
+			
+	-       ตรวจสอบการเลือก Radio button ต้อง Required Field เท่านั้น โดยระบบจะ Default ค่าตั้งต้น เป็นตัวเลือกที่ 2 เสมอ		
+F-0009	ตรวจสอบข้อมูลที่ Improve Report on QV ดังนี้		
+	-       ตรวจสอบการเพิ่ม field “MS20.Number_of_Staff” บน QV Report (ถัง MS20)		
+	-       ตรวจสอบเงื่อนไขการแสดงผล ว่าข้อมูลที่บันทึกไว้ใน Merge Card Process ผ่าน Mobile Staff เป็นไปตามเงื่อนไขที่กำหนดไว้ที่ ถัง MS20 		
