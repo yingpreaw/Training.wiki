@@ -1,3 +1,11 @@
+1. ตรววจสอบการ Import AMLO 
+-ไม่ต้อง Insert ข้อมูลลงที่ AS400
+- Insert ข้อมูลลงที่ MySQL datatomson
+2. แก้ไขการ Check ลูกค้า RL SCREEN ที่หน้า VIEW CUSTOMER/VERIFY 
+3. แก้ไขการ Check ลูกค้า IL SYSTEM ที่หน้า Judgment 
+4. เพิ่ม EXE Job Schedule Daily ทุกวันตอน 23:30  เพื่อ update ค่า CSN และ CHECK_DAILY = N 
+
+
 1. PO Pretty cash (OT0013) >>เคส Absorb WHT ออก Cert ให้ผู้ถูกหักภาษี ชื่อ ที่อยู่ของผู้หัก จ่าย Pretty Case ให้พนักงาน
 > 2000000369/2000000376
 
