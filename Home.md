@@ -1,11 +1,21 @@
-1. ตรววจสอบการ Import AMLO 
+🔥🔥F-0001 ตรววจสอบการ Import AMLO 
 -ไม่ต้อง Insert ข้อมูลลงที่ AS400
 - Insert ข้อมูลลงที่ MySQL datatomson
-2. แก้ไขการ Check ลูกค้า RL SCREEN ที่หน้า VIEW CUSTOMER/VERIFY 
-3. แก้ไขการ Check ลูกค้า IL SYSTEM ที่หน้า Judgment 
-4. เพิ่ม EXE Job Schedule Daily ทุกวันตอน 23:30  เพื่อ update ค่า CSN และ CHECK_DAILY = N 
+🔥🔥F-0002 
+🔥🔥F-0003 แก้ไขการ Check ลูกค้า RL SCREEN ที่หน้า VIEW CUSTOMER/VERIFY 
+🔥🔥F-0004 แก้ไขการ Check ลูกค้า IL SYSTEM ที่หน้า Judgment 
+🔥🔥F-0005 เพิ่ม EXE Job Schedule Daily ทุกวันตอน 23:30  เพื่อ update ค่า CSN และ CHECK_DAILY = N 
 
-
+Check List ส่ง Move Program แต่ละ Function
+🔥🔥F-0001 Mobile Staff สอบถามข้อมูล ✅️ ส่งเข้า SIT แล้ว ❌ มี Defect  1 ข้อ
+🔥🔥F-0002 Mobile Staff เพิ่มเอกสาร	❌ ยังไม่ส่ง SIT
+🔥🔥F-0003 Mobile Staff ติดตามผล ❌ ยังไม่ส่ง SIT
+🔥🔥F-0004 Change Customer Data System ❌ ยังไม่ส่ง SIT		
+🔥🔥F-0005 RL Screen	❌ ยังไม่ส่ง SIT	
+🔥🔥F-0006 CS Screen ❌ ยังไม่ส่ง SIT
+🔥🔥F-0007 Report Reconcile ❌ ยังไม่ส่ง SIT
+🔥🔥F-0008 Mobile Staff กรอกใบสมัคร ✅️ ส่งเข้า SIT 
+🔥🔥F-0009- QV ❌ ยังไม่ส่ง SIT
 1. PO Pretty cash (OT0013) >>เคส Absorb WHT ออก Cert ให้ผู้ถูกหักภาษี ชื่อ ที่อยู่ของผู้หัก จ่าย Pretty Case ให้พนักงาน
 > 2000000369/2000000376
 
