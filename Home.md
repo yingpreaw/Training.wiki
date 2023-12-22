@@ -1,6 +1,28 @@
 🔥🔥F-0001 ตรววจสอบการ Import AMLO 
 -ไม่ต้อง Insert ข้อมูลลงที่ AS400
 - Insert ข้อมูลลงที่ MySQL datatomson
+🔥🔥F-0002 เพิ่ม API pepServiceAPI 
+เป็น API สำหรับเช็คจากชื่อ นามสกุล ว่าชื่อ นามสกุลนั้นมีอยู่ในถังข้อมูล datatomson หรือไม่ แล้วทำการ Response กลับไปให้ยังระบบที่ทำการยิงมาถาม API
+การตอบกลับของ API มีสองกรณีดังนี้
+- isPEPs = true (เป็น PEP)
+- isPEPs = false (ไม่เป็น PEP)
+API จะมีการ Flag ค่า Y ลงใน Filed Name CHECK_DAILY ที่ MySQL datatomson ของชื่อ นามสกุล ที่มีการยิงมาถาม API
+🔥🔥F-0003 แก้ไขการ Check ลูกค้า RL SCREEN ที่หน้า VIEW CUSTOMER/VERIFY 
+🔥🔥F-0004 แก้ไขการ Check ลูกค้า IL SYSTEM ที่หน้า Judgment 
+🔥🔥F-0005  เพิ่ม EXE Job Schedule Daily ทุกวันตอน 23:30  เพื่อ update ค่า CSN และ CHECK_DAILY = N
+	ตรวจสอบ ข้อมูลหน้า CALL SCREEN
+🔥🔥F-0006	ตรวจสอบ ข้อมูลหน้า CS SCREEN
+
+F-0007	เพิ่ม EXE Job Schedule Daily ทุกวันตอน 23:30 เพื่อ
+- เป็นการ update ค่า CSN และ CHECK_DAILY = N สำหรับลูกค้าที่มาสมัครกับ ESB ลงที่ถัง datatomson ให้ qlickview เข้ามาดึงข้อมูลไปใช้
+- เมื่อทำการ Update Data เรียบร้อยให้ทำการส่ง mail ออกไปที่แจ้งให้ทาง Oper รับทราบว่าการทำงานของ Job เรียบร้อย
+Flag ค่า FLG_CODE = RISK และ FLG_VALUE = RISK 2 ลงใน DB Name flagfullfill ที่ตาราง tm_flag_01 ตาม CSN ลูกค้า
+
+
+
+🔥🔥F-0001 ตรววจสอบการ Import AMLO 
+-ไม่ต้อง Insert ข้อมูลลงที่ AS400
+- Insert ข้อมูลลงที่ MySQL datatomson
 🔥🔥F-0002 
 🔥🔥F-0003 แก้ไขการ Check ลูกค้า RL SCREEN ที่หน้า VIEW CUSTOMER/VERIFY 
 🔥🔥F-0004 แก้ไขการ Check ลูกค้า IL SYSTEM ที่หน้า Judgment 
