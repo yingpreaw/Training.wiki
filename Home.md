@@ -1,4 +1,9 @@
-🔥🔥F-0001 ตรววจสอบการ Import AMLO 
+
+[ESB-UAT Scenarios Plan V1.1_R2_edit_231218.xlsx](https://github.com/yingpreaw/Training/files/13768374/ESB-UAT.Scenarios.Plan.V1.1_R2_edit_231218.xlsx)
+
+🔥🔥F
+[ESB-UAT Scenarios Plan V1.1_R2_edit_231218.xlsx](https://github.com/yingpreaw/Training/files/13768373/ESB-UAT.Scenarios.Plan.V1.1_R2_edit_231218.xlsx)
+-0001 ตรววจสอบการ Import AMLO 
 -ไม่ต้อง Insert ข้อมูลลงที่ AS400
 - Insert ข้อมูลลงที่ MySQL datatomson
 🔥🔥F-0002 เพิ่ม API pepServiceAPI 
