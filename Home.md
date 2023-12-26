@@ -1,3 +1,16 @@
+🔥F-0001	ตรวจสอบ เพิ่มการแสดงข้อมูลที่หน้าจอ “Request Update Salary”  หลังการทำ KYC  ดังนี้		63%	
+🔥F-0002 	ตรวจสอบ การแสดง Pop Up SMS History ที่หน้า “Request Update Salary”		100%	
+🔥F-0003 	ตรวจสอบ Authorized การพิมพ์เอกสารลูกค้าที่มีการUpload ผ่านLink SMS ที่หน้า Request Update Salary		18%	บาง JD Codeไม่พบหน้า Request Update Salary 
+🔥F-0004 	ตรวจสอบ การกด Send SMS เพื่อขอเอกสารเพิ่มเติมที่หน้า “Request Update Salary”		100%	
+🔥F-0005 	ตรวจสอบ เพิ่มการส่ง SMS เพื่อขอเอกสาร Update Salary เพิ่มเติม ที่หน้าจอ “Update Salary (Interview)”		89%	ติดปัญหา Interview ไม่สามารถ Confirm ได้
+🔥F-0006 	ตรวจสอบ เพิ่มการแสดงข้อมูล “SMS History” ที่หน้าจอ “Update Salary (Interview)”		100%	
+🔥F-0007 	ตรวจสอบ การแสดง Pop Up SMS History ที่หน้า “Update Salary (Interview)”		0%	
+🔥F-0008 	ตรวจสอบ เพิ่มการแสดงข้อมูล “New Doc” ที่หน้าจอ “Update Salary (Interview)”		67%	
+🔥F-0009	ตรวจสอบ เพิ่มการแสดงข้อมูล “Document” ที่หน้าจอ “Update Salary (Interview)”		67%	
+🔥F-0010	ตรวจสอบ Authorized การพิมพ์เอกสารลูกค้าที่มีการUpload ผ่านLink SMS หน้าจอ “Update Salary (Interview)		18%	บาง JD Codeไม่พบหน้า Update Salary (Interview)
+🔥F-0011	ตรวจสอบ แสดงข้อมูล “New Salary” ที่หน้าจอ “Approve Update Salary”		0%	
+🔥F-0012 	ตรวจสอบ การแก้ไขการบันทึกข้อมูล New TCL RCL ที่หน้าจอ “Approve Update Salary”		0%	
+
 
 [ESB-UAT Scenarios Plan V1.1_R2_edit_231218.xlsx](https://github.com/yingpreaw/Training/files/13768374/ESB-UAT.Scenarios.Plan.V1.1_R2_edit_231218.xlsx)
 
