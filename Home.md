@@ -2,7 +2,9 @@
 -ไม่ต้อง Insert ข้อมูลลงที่ AS400
 - Insert ข้อมูลลงที่ MySQL datatomson
 🔥🔥F-0002 เพิ่ม API pepServiceAPI 
-เป็น API สำหรับเช็คจากชื่อ นามสกุล ว่าชื่อ นามสกุลนั้นมีอยู่ในถังข้อมูล datatomson หรือไม่ แล้วทำการ Response กลับไปให้ยังระบบที่ทำการยิงมาถาม API
+เป็น API สำหรับเช็คจากชื่อ นามสกุล ว่าชื่อ นามสกุลนั้นมีอยู่ในถังข้อมูล datatomson หรือไม่
+[ESB-UAT Scenarios Plan V1.1_R2_edit_231218.xlsx](https://github.com/yingpreaw/Training/files/13768271/ESB-UAT.Scenarios.Plan.V1.1_R2_edit_231218.xlsx)
+ แล้วทำการ Response กลับไปให้ยังระบบที่ทำการยิงมาถาม API
 การตอบกลับของ API มีสองกรณีดังนี้
 - isPEPs = true (เป็น PEP)
 - isPEPs = false (ไม่เป็น PEP)
