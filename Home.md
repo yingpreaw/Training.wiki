@@ -2,6 +2,8 @@
 [ESB-UAT Scenarios Plan V1.1_R2_edit_231218.xlsx](https://github.com/yingpreaw/Training/files/13768374/ESB-UAT.Scenarios.Plan.V1.1_R2_edit_231218.xlsx)
 
 🔥🔥F
+[ESB_PMR Process.pptx](https://github.com/yingpreaw/Training/files/13768561/ESB_PMR.Process.pptx)
+
 [ESB-UAT Scenarios Plan V1.1_R2_edit_231218.xlsx](https://github.com/yingpreaw/Training/files/13768373/ESB-UAT.Scenarios.Plan.V1.1_R2_edit_231218.xlsx)
 -0001 ตรววจสอบการ Import AMLO 
 -ไม่ต้อง Insert ข้อมูลลงที่ AS400
