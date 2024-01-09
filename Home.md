@@ -1,13 +1,13 @@
-3.	การตรวจสอบข้อมูล (IFRS9 Reconcile ระหว่าง AS400 กับ Enterprise) มีขั้นตอนดังนี้
-3.1	Count row by Status และ Compare ระหว่าง AS400 กับ Enterprise หากไม่เท่ากันให้ตรวจสอบข้อมูลทั้ง AS400 และ Enterprise ว่ามีหรือไม่  หาก Enterprise ไม่มีให้ Sync data อีกครั้ง
-3.2	รายการใดที่ Status และจำนวน Record ตรงกันให้ตรวจสอบข้อมูลทุกคอลัมน์ต้องตรงกัน  หากไม่ตรงให้ Sync data และตรวจสอบอีกที
-3.3	จากข้อ 3.2 หากไม่ตรงกันอีก  ฝั่ง Enterprise ตรวจสอบการคำนวณว่าถูกต้องหรือไม่
+3. การตรวจสอบข้อมูล (IFRS9 Reconcile ระหว่าง AS400 กับ Enterprise) มีขั้นตอนดังนี้
+ 3.1 Count row by Status และ Compare ระหว่าง AS400 กับ Enterprise หากไม่เท่ากันให้ตรวจสอบข้อมูลทั้ง AS400 และ Enterprise ว่ามีหรือไม่  หาก Enterprise ไม่มีให้ Sync data อีกครั้ง
+ 3.2 รายการใดที่ Status และจำนวน Record ตรงกันให้ตรวจสอบข้อมูลทุกคอลัมน์ต้องตรงกัน  หากไม่ตรงให้ Sync data และตรวจสอบอีกที
+ 3.3 จากข้อ 3.2 หากไม่ตรงกันอีก  ฝั่ง Enterprise ตรวจสอบการคำนวณว่าถูกต้องหรือไม่
 
 
 ✅️ AS400DB01.RLOD0001.RLMS04	RL MASTER RECEIVE
 ✅️ AS400DB01.RLOD0001.RLMS74	RL MASTER RECEIVE WO
-✅️ AS400DB01.RLOD0001.RLMS09	RL Penalty file (Penaly balance)
-✅️ AS400DB01.RLOD0001.RLMS86	RL Other Expens file (Fee Balance)
+✅️ AS400DB01.RLOD0001.RLMS09	RL Penalty file (Penalty balance)
+✅️ AS400DB01.RLOD0001.RLMS86	RL Other Expense file (Fee Balance)
 ✅️ AS400DB01.CSOD0001.CSMS03	Credit Line All Biz
 ✅️ CustomerDB01.CustomerInfo.CustomerCreditLine	CIS Master File
 ✅️ BusinessDB01.ContractInfo.ContractGeneral	RL Application Info (Contract Info)
