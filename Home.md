@@ -1,3 +1,13 @@
+✅️ AS400DB01.RLOD0001.RLMS04	RL MASTER RECEIVE
+✅️ AS400DB01.RLOD0001.RLMS74	RL MASTER RECEIVE WO
+✅️ AS400DB01.RLOD0001.RLMS09	RL Penalty file (Penaly balance)
+✅️ AS400DB01.RLOD0001.RLMS86	RL Other Expens file (Fee Balance)
+✅️ AS400DB01.CSOD0001.CSMS03	Credit Line All Biz
+✅️ CustomerDB01.CustomerInfo.CustomerCreditLine	CIS Master File
+✅️ BusinessDB01.ContractInfo.ContractGeneral	RL Application Info (Contract Info)
+✅️ BusinessDB01.ContractInfo.ContractMovement	RL Contract Info file
+
+
 Update Progress
 🔥F-0001	ดึงข้อมูลจาก ระบบ AS400 มา อยู่บนระบบ OA Screen	
 ✅️ ทดสอบผ่านแล้ว 41%	
