@@ -1,3 +1,7 @@
+
+
+[JV Test_BIM07 IL.xlsx](https://github.com/yingpreaw/Training/files/13911295/JV.Test_BIM07.IL.xlsx)
+
 กลุ่ม 1
 ✨ณพงศ์
 🌷แนน   
