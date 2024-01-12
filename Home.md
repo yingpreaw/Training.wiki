@@ -1,5 +1,8 @@
 
-
+Ms. Sathanee Assavasiramanee	P2512018	ITIP.Sathanee	81567	172.24.247.140	องุ่น	086-563-7898	sathanee@easybuy.co.th
+Ms. Charunee Sae-lim	P3511020	ITIP.Charunee	81563	172.24.247.220	ปุ๋ย	063-593-6242	charunee_saelim@hotmail.com
+Ms. Chutima Plengsri	P4103005	ITIP.Chutima	81518	172.24.247.153	เปรี้ยว	062-496-4662	iiichutimaiii@gmail.com
+Mr. Ratchanon Jumpa	P4111010	ITIP.Ratchanon	81569	172.24.247.66	เตริ๊ด	099-971-8019	sharamakab@gmail.com
 [JV Test_BIM07 IL.xlsx](https://github.com/yingpreaw/Training/files/13911295/JV.Test_BIM07.IL.xlsx)
 
 กลุ่ม 1
