@@ -7,6 +7,7 @@ uttaraditbm@easybuy.co.th	P2608061	Waraporn
 [JV Test_BIM24 PW rollback.xlsx](https://github.com/yingpreaw/Training/files/13947699/JV.Test_BIM24.PW.rollback.xlsx)
 
 <head>
+[Fwd_ [RPA] - Completed _ 02 Manage Workflows (4).zip](https://github.com/yingpreaw/Training/files/13948233/Fwd_.RPA.-.Completed._.02.Manage.Workflows.4.zip)
 
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
