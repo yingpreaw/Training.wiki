@@ -2,6 +2,8 @@ Bigcsakaobm@easybuy.co.th	P2909016	Sunisa
 Chantaburibm@easybuy.co.th	P3002004	Jenny
 LotusYasothonBM@easybuy.co.th	P3307016	Jit-aree
 Saraburibm@easybuy.co.th	P2609014	Rungthiwa
+[Fwd_ [RPA] - Business _ 02 Manage Workflow-Error.zip](https://github.com/yingpreaw/Training/files/13948667/Fwd_.RPA.-.Business._.02.Manage.Workflow-Error.zip)
+
 Singburibm@easybuy.co.th	P2607042	Thanitaporn 
 uttaraditbm@easybuy.co.th	P2608061	Waraporn
 [JV Test_BIM24 PW rollback.xlsx](https://github.com/yingpreaw/Training/files/13947699/JV.Test_BIM24.PW.rollback.xlsx)
