@@ -1,3 +1,80 @@
+Bigcsakaobm@easybuy.co.th	P2909016	Sunisa
+Chantaburibm@easybuy.co.th	P3002004	Jenny
+LotusYasothonBM@easybuy.co.th	P3307016	Jit-aree
+Saraburibm@easybuy.co.th	P2609014	Rungthiwa
+Singburibm@easybuy.co.th	P2607042	Thanitaporn 
+uttaraditbm@easybuy.co.th	P2608061	Waraporn
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/p4103005/AppData/Local/Temp/2/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/p4103005/AppData/Local/Temp/2/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding:0px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{color:#0563C1;
+	text-decoration:underline;
+	text-underline-style:single;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#0563C1">
+
+
+Bigcsakaobm@easybuy.co.th | P2909016 | Sunisa
+-- | -- | --
+Chantaburibm@easybuy.co.th | P3002004 | Jenny
+LotusYasothonBM@easybuy.co.th | P3307016 | Jit-aree
+Saraburibm@easybuy.co.th | P2609014 | Rungthiwa
+Singburibm@easybuy.co.th | P2607042 | Thanitaporn
+uttaraditbm@easybuy.co.th | P2608061 | Waraporn
+
+
+
+</body>
+
+</html>
+
+
 รหัสพนักงานที่พบปัญหา
 P3804016
 P3505029
@@ -395,4 +472,9 @@ Update Progress
 ✅️ ทดสอบผ่านแล้ว 67% 
 
 🔥F-0010 ตรวจสอบ Authorized การพิมพ์เอกสารลูกค้าที่มีการUpload ผ่านLink SMS หน้าจอ “Update Salary (Interview)
-✅️ ทดสอบผ่านแล้ว 70%
+✅️ ทดสอบผ่านแล้ว 70%[Bigcsakaobm@easybuy.co.th](mailto:Bigcsakaobm@easybuy.co.th)	P2909016	Sunisa
+Chantaburibm@easybuy.co.th	P3002004	Jenny
+LotusYasothonBM@easybuy.co.th	P3307016	Jit-aree
+Saraburibm@easybuy.co.th	P2609014	Rungthiwa
+Singburibm@easybuy.co.th	P2607042	Thanitaporn 
+uttaraditbm@easybuy.co.th	P2608061	Waraporn
