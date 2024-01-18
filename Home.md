@@ -1,5 +1,35 @@
+
+[EP5. การอนุมัติ Approver (สำหรับผู้อนุมัติเท่านั้น).pdf](https://github.com/yingpreaw/Training/files/13971487/EP5.Approver.pdf)
+[EP4.การ Goods Receipt.pptx.pdf](https://github.com/yingpreaw/Training/files/13971488/EP4.Goods.Receipt.pptx.pdf)
+
+[EP4.การ Goods Receipt.pptx.pdf](https://github.com/yingpreaw/Training/files/13971490/EP4.Goods.Receipt.pptx.pdf)
+[EP2.การสร้าง PR โดยการเลือกสินค้าจาก Catalog.pptx.pdf](https://github.com/yingpreaw/Training/files/13971489/EP2.PR.Catalog.pptx.pdf)
+[EP1. การจัดการหน้าจอการทำงาน CL (Add App).pptx.pdf](https://github.com/yingpreaw/Training/files/13971492/EP1.CL.Add.App.pptx.pdf)
+
 Bigcsakaobm@easybuy.co.th	P2909016	Sunisa
 Chantaburibm@easybuy.co.th	P3002004	Jenny
+[EP3.การสร้าง PR โดยการเลือกสินค้าจาก Mater Data.pptx.pdf](https://github.com/yingpreaw/Training/files/13971493/EP3.PR.Mater.Data.pptx.pdf)
+[EP1. การจัดการหน้าจอการทำงาน CL (Add App).pptx.pdf](https://github.com/yingpreaw/Training/files/13971496/EP1.CL.Add.App.pptx.pdf)
+[EP5. การอนุมัติ Approver (สำหรับผู้อนุมัติเท่านั้น).pdf](https://github.com/yingpreaw/Training/files/13971497/EP5.Approver.pdf)
+[EP3.การสร้าง PR โดยการเลือกสินค้าจาก Mater Data.pptx.pdf](https://github.com/yingpreaw/Training/files/13971494/EP3.PR.Mater.Data.pptx.pdf)
+[EP5. การอนุมัติ Approver (สำหรับผู้อนุมัติเท่านั้น).pdf](https://github.com/yingpreaw/Training/files/13971499/EP5.Approver.pdf)
+[EP2.การสร้าง PR โดยการเลือกสินค้าจาก Catalog.pptx.pdf](https://github.com/yingpreaw/Training/files/13971501/EP2.PR.Catalog.pptx.pdf)
+[EP2.การสร้าง PR โดยการเลือกสินค้าจาก Catalog.pptx.pdf](https://github.com/yingpreaw/Training/files/13971502/EP2.PR.Catalog.pptx.pdf)
+[EP2.การสร้าง PR โดยการเลือกสินค้าจาก Catalog.pptx.pdf](https://github.com/yingpreaw/Training/files/13971504/EP2.PR.Catalog.pptx.pdf)
+[EP4.การ Goods Receipt.pptx.pdf](https://github.com/yingpreaw/Training/files/13971505/EP4.Goods.Receipt.pptx.pdf)
+[EP1. การจัดการหน้าจอการทำงาน CL (Add App).pptx.pdf](https://github.com/yingpreaw/Training/files/13971506/EP1.CL.Add.App.pptx.pdf)
+[EP1. การจัดการหน้าจอการทำงาน CL (Add App).pptx.pdf](https://github.com/yingpreaw/Training/files/13971507/EP1.CL.Add.App.pptx.pdf)
+[EP4.การ Goods Receipt.pptx.pdf](https://github.com/yingpreaw/Training/files/13971508/EP4.Goods.Receipt.pptx.pdf)
+[EP1. การจัดการหน้าจอการทำงาน CL (Add App).pptx.pdf](https://github.com/yingpreaw/Training/files/13971510/EP1.CL.Add.App.pptx.pdf)
+[EP5. การอนุมัติ Approver (สำหรับผู้อนุมัติเท่านั้น).pdf](https://github.com/yingpreaw/Training/files/13971512/EP5.Approver.pdf)
+[EP5. การอนุมัติ Approver (สำหรับผู้อนุมัติเท่านั้น).pdf](https://github.com/yingpreaw/Training/files/13971513/EP5.Approver.pdf)
+[EP3.การสร้าง PR โดยการเลือกสินค้าจาก Mater Data.pptx.pdf](https://github.com/yingpreaw/Training/files/13971514/EP3.PR.Mater.Data.pptx.pdf)
+[EP3.การสร้าง PR โดยการเลือกสินค้าจาก Mater Data.pptx.pdf](https://github.com/yingpreaw/Training/files/13971515/EP3.PR.Mater.Data.pptx.pdf)
+[Uploading EP2.การสร้าง PR โดยการเลือกสินค้าจาก Catalog.pptx.pdf…]()
+[Uploading EP4.การ Goods Receipt.pptx.pdf…]()
+
+[EP3.การสร้าง PR โดยการเลือกสินค้าจาก Mater Data.pptx.pdf](https://github.com/yingpreaw/Training/files/13971493/EP3.PR.Mater.Data.pptx.pdf)
+
 LotusYasothonBM@easybuy.co.th	P3307016	Jit-aree
 Saraburibm@easybuy.co.th	P2609014	Rungthiwa
 [Fwd_ [RPA] - Business _ 02 Manage Workflow-Error.zip](https://github.com/yingpreaw/Training/files/13948667/Fwd_.RPA.-.Business._.02.Manage.Workflow-Error.zip)
