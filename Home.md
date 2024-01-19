@@ -1,3 +1,8 @@
+Operator@easybuy.co.th
+Pongsak@easybuy.co.th
+viratphon@easybuy.co.th
+Pennapa@easybuy.co.th
+Pisarn@mail.in
 
 [EP5. การอนุมัติ Approver (สำหรับผู้อนุมัติเท่านั้น).pdf](https://github.com/yingpreaw/Training/files/13971487/EP5.Approver.pdf)
 [EP4.การ Goods Receipt.pptx.pdf](https://github.com/yingpreaw/Training/files/13971488/EP4.Goods.Receipt.pptx.pdf)
