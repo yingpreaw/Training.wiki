@@ -1,3 +1,120 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/p4103005/AppData/Local/Temp/2/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/p4103005/AppData/Local/Temp/2/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Tahoma, sans-serif;
+	mso-font-charset:222;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{font-size:9.0pt;
+	font-weight:700;
+	font-family:Tahoma, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	background:#D9D9D9;
+	mso-pattern:black none;}
+.xl64
+	{font-size:9.0pt;
+	font-family:Tahoma, sans-serif;
+	mso-font-charset:0;
+	vertical-align:top;}
+.xl65
+	{font-size:9.0pt;
+	font-family:Tahoma, sans-serif;
+	mso-font-charset:0;
+	vertical-align:top;
+	background:#DDEBF7;
+	mso-pattern:black none;}
+.xl66
+	{font-size:9.0pt;
+	font-family:Tahoma, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:top;
+	background:#DDEBF7;
+	mso-pattern:black none;}
+.xl67
+	{font-size:9.0pt;
+	font-family:Tahoma, sans-serif;
+	mso-font-charset:0;
+	vertical-align:top;
+	background:#DDEBF7;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl68
+	{font-size:9.0pt;
+	font-family:Tahoma, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:top;
+	background:#DDEBF7;
+	mso-pattern:black none;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+ประเภทรางวัล |  
+-- | --
+ขวัญใจมวลชน (1) | •	บุคลิกภาพดี เป็นที่รักใคร่   น่าเอ็นดู มีเมตตากรุณา     •	เป็นที่ชื่นชอบของเพื่อนร่วมงาน     •	มีมนุษยสัมพันธ์ที่ดี สามารถเข้ากับเพื่อนร่วมงาน เป็นที่รักใคร่     •	สามารถสื่อสารได้อย่างมีประสิทธิภาพ   สามารถสื่อสารกับเพื่อนร่วมงานได้อย่างเข้าใจและเข้าถึง     •	มีผลงานเป็นที่ประจักษ์ มีผลงานที่เป็นประโยชน์ต่อสังคม   เป็นที่ยอมรับจากเพื่อนร่วมงาน
+รางวัล Guru   (ที่ปรึกษา) (1) | •	มีความรู้   ความสามารถ ประสบการณ์ในสาขาวิชาชีพที่เชี่ยวชาญ     •	เป็นผู้ให้คำปรึกษาที่ดี มีทักษะในการถ่ายทอดความรู้ ประสบการณ์   และคำแนะนำ     •	เป็นผู้ฟังที่ดี มีความเข้าใจในปัญหาของผู้อื่น     •	มีมนุษยสัมพันธ์ที่ดี สามารถเป็นที่ปรึกษาได้อย่างเข้าถึงและเป็นที่ไว้วางใจ     •	เป็นผู้ที่มีจิตสาธารณะ   มุ่งมั่นถ่ายทอดความรู้และประสบการณ์เพื่อประโยชน์ของผู้อื่น
+Team Player Award   (1) | •	ทำงานเป็นทีมได้อย่างมีประสิทธิภาพ   ช่วยเหลือเกื้อกูลกัน     •	มีน้ำใจ เอื้อเฟื้อเผื่อแผ่   ช่วยเหลือเพื่อนร่วมงานโดยไม่หวังสิ่งตอบแทน     •	ยอมรับฟังความคิดเห็นของผู้อื่น ทำงานร่วมกันอย่างเป็นหนึ่งเดียว     •	แก้ปัญหาและอุปสรรคร่วมกันได้อย่างสร้างสรรค์     •	มุ่งมั่นพัฒนาตัวเองเพื่อประโยชน์ของทีม
+Anti - Fragile (1) | •	ปรับตัวได้ดี   เรียนรู้และเติบโตจากประสบการณ์     •	ยืดหยุ่น ปรับตัวให้เข้ากับสถานการณ์ที่เปลี่ยนแปลง     •	มองโลกในแง่ดี มองหาโอกาสจากปัญหาและอุปสรรค     •	กล้าคิด กล้าทำ กล้ารับความเสี่ยง     •	เรียนรู้จากความผิดพลาด และพัฒนาตนเองอย่างต่อเนื่อง
+รางวัลมารยาทงาม (1) | •	มีมารยาทที่ดีต่อตนเอง ผู้อื่น   และสังคม     •	รู้จักกาลเทศะ ปฏิบัติตนอย่างเหมาะสมในสถานการณ์ต่างๆ     •	มีความสุภาพอ่อนโยน ถ่อมตน มีน้ำใจ     •	มีความรับผิดชอบต่อตนเองและผู้อื่น     •	รักษาความสะอาด ความเป็นระเบียบเรียบร้อย     •	เป็นแบบอย่างที่ดีให้กับผู้อื่น
+
+
+
+</body>
+
+</html>
+
+
+
 Operator@easybuy.co.th
 Pongsak@easybuy.co.th
 viratphon@easybuy.co.th
