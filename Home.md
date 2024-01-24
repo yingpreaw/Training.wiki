@@ -1,4 +1,7 @@
 
+[ConvertFilesEasyBuy.zip](https://github.com/yingpreaw/Training/files/14035578/ConvertFilesEasyBuy.zip)
+[ZFINI004_ZFINI005_Test Case.xlsx](https://github.com/yingpreaw/Training/files/14035584/ZFINI004_ZFINI005_Test.Case.xlsx)
+
 [V.1_0_0_2_EasyBuy.zip](https://github.com/yingpreaw/Training/files/14031833/V.1_0_0_2_EasyBuy.zip)
 
 
