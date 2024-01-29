@@ -1,3 +1,9 @@
+กรณี ID ลูกค้าไม่ถูกต้อง
+กรณี ลูกค้า Blacklist
+กรณี ลูกค้า Sales Write off
+กรณี ลูกค้า P-Part/Re-finance/Compromise customer
+กรณี ลูกค้า Reject & Blacklist
+กรณี ลูกค้า ลูกค้าไม่ผ่านเงื่อนไข Payment History
 
 [SAP iRPA Folder Strcuture_ESB_V.1.0.pptx]
 (https://github.com/yingpreaw/Training/files/14081664/SAP.iRPA.Folder.Strcuture_ESB_V.1.0.pptx)
@@ -13,6 +19,7 @@ https://easybuyesa.ekoapp.com/
 esa plus บน web ครับ
 [ConvertFilesEasyBuy.zip](https://github.com/yingpreaw/Training/files/14035578/ConvertFilesEasyBuy.zip)
 [ZFINI004_ZFINI005_Test Case.xlsx](https://github.com/yingpreaw/Training/files/14035584/ZFINI004_ZFINI005_Test.Case.xlsx)
+
 
 [V.1_0_0_2_EasyBuy.zip](https://github.com/yingpreaw/Training/files/14031833/V.1_0_0_2_EasyBuy.zip)
 
