@@ -1,4 +1,8 @@
 
+[SAP iRPA Folder Strcuture_ESB_V.1.0.pptx]
+(https://github.com/yingpreaw/Training/files/14081664/SAP.iRPA.Folder.Strcuture_ESB_V.1.0.pptx)
+
+
 [V1.4_ConvertFileEasyBuy.zip](https://github.com/yingpreaw/Training/files/14081561/V1.4_ConvertFileEasyBuy.zip)
 
 [ConvertFilesEasyBuy_รอบ7.zip](https://github.com/yingpreaw/Training/files/14081201/ConvertFilesEasyBuy_.7.zip)
