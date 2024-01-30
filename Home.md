@@ -1,3 +1,14 @@
+     👉Retrieve Master Bank Account
+     👉ZFINI007 (RPA) : Interface Expense(ขาเบิก)
+     👉ZFINI007 (RPA) : Interface Expense(ขาเคลียร์)
+     👉ZFINI002 (RPA) : Interface AS400
+     👉ZFIN003 (RPA) : Interface Financial
+     👉ZFINI007 (RPA) : Interface Payroll
+     👉ZFINI008 (RPA) : Mass Asset Transfer
+     👉ZFINF003 (RPA) : Mass Voucher Print Form
+     👉ZFINF001 (RPA) : Upload AP Invoice
+     👉ZMMC002 (RPA) : Import Purchase Workflow
+
 กรณี ID ลูกค้าไม่ถูกต้อง
 กรณี ลูกค้า Blacklist
 กรณี ลูกค้า Sales Write off
