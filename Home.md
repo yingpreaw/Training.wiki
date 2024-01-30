@@ -9,6 +9,10 @@
      👉ZFINF001 (RPA) : Upload AP Invoice
      👉ZMMC002 (RPA) : Import Purchase Workflow
 
+
+[ESB_Import Production users SAP IAS template_20240115.xlsx](https://github.com/yingpreaw/Training/files/14095251/ESB_Import.Production.users.SAP.IAS.template_20240115.xlsx)
+
+
 กรณี ID ลูกค้าไม่ถูกต้อง
 กรณี ลูกค้า Blacklist
 กรณี ลูกค้า Sales Write off
