@@ -9,6 +9,7 @@
      👉ZFINF001 (RPA) : Upload AP Invoice
      👉ZMMC002 (RPA) : Import Purchase Workflow
 
+[Task Robot.xlsx](https://github.com/yingpreaw/Training/files/14097512/Task.Robot.xlsx)
 
 [ESB_Import Production users SAP IAS template_20240115.xlsx](https://github.com/yingpreaw/Training/files/14095251/ESB_Import.Production.users.SAP.IAS.template_20240115.xlsx)
 
