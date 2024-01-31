@@ -1,4 +1,76 @@
-     👉Retrieve Master Bank Account
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+Pralom | Piti | Pralom@easybuy.co.th
+-- | -- | --
+Busaya | Tun-auilee | busaya@easybuy.co.th
+Supaporn | Kaewyod | SUPAPORNK@easybuy.co.th
+Davit | Kaewwiset | David@easybuy.co.th
+Samai | Kampon | Samai@easybuy.co.th
+Piyachat | Wangvijit | piyachat@easybuy.co.th
+Phornphimol | Rodtavorn | phornphimonr@easybuy.co.th
+Wasan | Nuanghom | CAL.3.Wasan <wasan@easybuy.co.th>
+Sanya | Tayaek | CAL.3.Sanya <Sanya@easybuy.co.th>
+Sawitri | Srikhum | CAL.3.Sawitri <sawitri@easybuy.co.th>
+Saradetch | Meekangvan | CM.Saradetch <Saradetch@easybuy.co.th>
+Chanchira | Meeboon | CAL.4.Chanchira <chanchira@easybuy.co.th>
+Arporn | Tunyaluxdeshow | Arporn@easybuy.co.th
+Narumol | Prajuabklang | narumol@easybuy.co.th
+Rungnakhon | Thanee | Rungnakhon@easybuy.co.th
+Apisit | Mainoi | Apisit@easybuy.co.th
+Niramol | Hommalai | Niramol@easybuy.co.th
+Jalinrat | Komsirin | JALINRAT@easybuy.co.th
+Preeyaporn | Suwansri | PreeyapornS@easybuy.co.th
+Phinyada | Keawboonyarit | PHINYADA@easybuy.co.th
+Wanich | Seangkul | Wanich@easybuy.co.th
+Wandee | Maneerat | Wandee@easybuy.co.th
+Pichaya | Thammakesorn | Pichaya@easybuy.co.th
+Wanwisa | Tappipit | Wanwisa@easybuy.co.th
+Vannapa | Thirasopon | Vannapa@easybuy.co.th
+Jirawan | Wangchauyklang | Jirawan@easybuy.co.th
+Tichada | Chinnawong | tichada@easybuy.co.th
+Sanchai | Khomuang | sanchai@easybuy.co.th
+Takeo | Noda | Noda@easybuy.co.th
+Rawat | Tongpon | Rawat@easybuy.co.th
+Pornthip | Lerkanan | Pornthip@easybuy.co.th
+Somrudee | BOONPRAKHOM | somrudee@easybuy.co.th
+
+<!--EndFragment-->
+</body>
+</html>Pralom	Piti	Pralom@easybuy.co.th
+Busaya	Tun-auilee	busaya@easybuy.co.th
+Supaporn	Kaewyod	SUPAPORNK@easybuy.co.th
+Davit	Kaewwiset	David@easybuy.co.th
+Samai	Kampon	Samai@easybuy.co.th
+Piyachat	Wangvijit	piyachat@easybuy.co.th
+Phornphimol	Rodtavorn	phornphimonr@easybuy.co.th
+Wasan	Nuanghom	CAL.3.Wasan <wasan@easybuy.co.th>
+Sanya	Tayaek	[CAL.3.Sanya <Sanya@easybuy.co.th>](mailto:Sanya@easybuy.co.th)
+Sawitri	Srikhum	[CAL.3.Sawitri <sawitri@easybuy.co.th>](mailto:sawitri@easybuy.co.th)
+Saradetch	Meekangvan	[CM.Saradetch <Saradetch@easybuy.co.th>](mailto:Saradetch@easybuy.co.th)
+Chanchira	Meeboon	[CAL.4.Chanchira <chanchira@easybuy.co.th>](mailto:chanchira@easybuy.co.th)
+Arporn	Tunyaluxdeshow	Arporn@easybuy.co.th
+Narumol	Prajuabklang	narumol@easybuy.co.th
+Rungnakhon	Thanee	Rungnakhon@easybuy.co.th
+Apisit	Mainoi	Apisit@easybuy.co.th
+Niramol	Hommalai	Niramol@easybuy.co.th
+Jalinrat	Komsirin	JALINRAT@easybuy.co.th
+Preeyaporn	Suwansri	PreeyapornS@easybuy.co.th
+Phinyada	Keawboonyarit	PHINYADA@easybuy.co.th
+Wanich	Seangkul	Wanich@easybuy.co.th
+Wandee	Maneerat	Wandee@easybuy.co.th
+Pichaya	Thammakesorn	Pichaya@easybuy.co.th
+Wanwisa	Tappipit	Wanwisa@easybuy.co.th
+Vannapa	Thirasopon	Vannapa@easybuy.co.th
+Jirawan	Wangchauyklang	Jirawan@easybuy.co.th
+Tichada	Chinnawong	tichada@easybuy.co.th
+Sanchai	Khomuang	sanchai@easybuy.co.th
+Takeo	Noda	Noda@easybuy.co.th
+Rawat	Tongpon	[Rawat@easybuy.co.th](mailto:Rawat@easybuy.co.th)
+Pornthip	Lerkanan	Pornthip@easybuy.co.th
+Somrudee	BOONPRAKHOM	[somrudee@easybuy.co.th](mailto:somrudee@easybuy.co.th)     
+
+👉Retrieve Master Bank Account
      👉ZFINI007 (RPA) : Interface Expense(ขาเบิก)
      👉ZFINI007 (RPA) : Interface Expense(ขาเคลียร์)
      👉ZFINI002 (RPA) : Interface AS400
