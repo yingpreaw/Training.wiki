@@ -1,4 +1,23 @@
 
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+SUPAPORNK@easybuy.co.th
+--
+piyachat@easybuy.co.th
+phornphimonr@easybuy.co.th
+CAL.3.Sawitri <sawitri@easybuy.co.th>
+CM.Saradetch <Saradetch@easybuy.co.th>
+CAL.4.Chanchira <chanchira@easybuy.co.th>
+Vannapa@easybuy.co.th
+Jirawan@easybuy.co.th
+Noda@easybuy.co.th
+Rawat@easybuy.co.th
+somrudee@easybuy.co.th
+
+<!--EndFragment-->
+</body>
+</html>
 [Task Robot.xlsx](https://github.com/yingpreaw/Training/files/14111171/Task.Robot.xlsx)
 
 
@@ -1067,4 +1086,14 @@ Chantaburibm@easybuy.co.th	P3002004	Jenny
 LotusYasothonBM@easybuy.co.th	P3307016	Jit-aree
 Saraburibm@easybuy.co.th	P2609014	Rungthiwa
 Singburibm@easybuy.co.th	P2607042	Thanitaporn 
-uttaraditbm@easybuy.co.th	P2608061	Waraporn
+uttaraditbm@easybuy.co.th	P2608061	WarapornSUPAPORNK@easybuy.co.th
+piyachat@easybuy.co.th
+phornphimonr@easybuy.co.th
+[CAL.3.Sawitri <sawitri@easybuy.co.th>](mailto:sawitri@easybuy.co.th)
+[CM.Saradetch <Saradetch@easybuy.co.th>](mailto:Saradetch@easybuy.co.th)
+[CAL.4.Chanchira <chanchira@easybuy.co.th>](mailto:chanchira@easybuy.co.th)
+Vannapa@easybuy.co.th
+Jirawan@easybuy.co.th
+Noda@easybuy.co.th
+[Rawat@easybuy.co.th](mailto:Rawat@easybuy.co.th)
+[somrudee@easybuy.co.th](mailto:somrudee@easybuy.co.th)
