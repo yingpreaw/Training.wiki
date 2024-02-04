@@ -1,4 +1,5 @@
 
+[automate roadmap2024.pptx](https://github.com/yingpreaw/Training/files/14157857/automate.roadmap2024.pptx)
 
 ![1698374676507](https://github.com/yingpreaw/Training/assets/117055745/8963eaa0-b38e-4c29-922b-574a6e629d0a)
 
