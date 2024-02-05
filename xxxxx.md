@@ -1,3 +1,7 @@
+kittikhunngamwong@gmail.com
+srianan.kamonchanok@gmail.com 
+saranya.chinsor@gmail.com 
+
 
 [automate roadmap2024.pptx](https://github.com/yingpreaw/Training/files/14157857/automate.roadmap2024.pptx)
 
