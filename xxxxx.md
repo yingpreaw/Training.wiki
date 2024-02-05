@@ -2,6 +2,173 @@ kittikhunngamwong@gmail.com
 srianan.kamonchanok@gmail.com 
 saranya.chinsor@gmail.com 
 
+Mr. Ratchanon Jumpa	sharamakab@gmail.com
+Miss. Saranya Chinsorranunt	saranya.chinsor@gmail.com
+Miss Kamonchanok Srianan	srianan.kamonchanok@gmail.com
+Mr. Panuwat Rujirawanich	
+Mr. Kittikhun Ngamwong	kittikhunngamwong@gmail.com
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/p4103005/AppData/Local/Temp/1/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/p4103005/AppData/Local/Temp/1/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Tahoma, sans-serif;
+	mso-font-charset:222;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl66
+	{font-size:9.0pt;
+	font-family:Leelawadee, sans-serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:#D9E1F2;
+	mso-pattern:#D9E1F2 none;}
+.xl67
+	{color:white;
+	font-weight:700;
+	font-family:Tahoma, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:#4472C4;
+	mso-pattern:#4472C4 none;
+	white-space:normal;}
+.xl68
+	{font-family:Tahoma, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:#D9E1F2;
+	mso-pattern:#D9E1F2 none;}
+.xl69
+	{font-family:Tahoma, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border:.5pt solid windowtext;}
+.xl70
+	{font-family:Tahoma, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;}
+.xl71
+	{font-family:Tahoma, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:#D9E1F2;
+	mso-pattern:#D9E1F2 none;}
+.xl72
+	{font-family:Tahoma, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;}
+.xl73
+	{font-family:Tahoma, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:#D9E1F2;
+	mso-pattern:#D9E1F2 none;}
+.xl74
+	{font-family:Tahoma, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;}
+.xl75
+	{color:white;
+	font-weight:700;
+	font-family:Tahoma, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:#4472C4;
+	mso-pattern:#4472C4 none;
+	white-space:normal;}
+.xl76
+	{font-family:Tahoma, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid #8EA9DB;
+	border-left:.5pt solid windowtext;
+	background:#D9E1F2;
+	mso-pattern:#D9E1F2 none;}
+.xl77
+	{font-family:Tahoma, sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid #8EA9DB;
+	border-left:.5pt solid windowtext;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+User   Name | email
+-- | --
+Mr. Ratchanon   Jumpa | sharamakab@gmail.com
+Miss. Saranya   Chinsorranunt | saranya.chinsor@gmail.com
+Miss   Kamonchanok Srianan | srianan.kamonchanok@gmail.com
+Mr. Panuwat   Rujirawanich |  
+Mr. Kittikhun Ngamwong | kittikhunngamwong@gmail.com
+
+
+
+</body>
+
+</html>
+
+
 
 [automate roadmap2024.pptx](https://github.com/yingpreaw/Training/files/14157857/automate.roadmap2024.pptx)
 
