@@ -1,105 +1,57 @@
 BC.Nisa 
 OC.Ajchara 
-CAL.4.Wararat 
 CAL.4.Kannikar 
-CAL.4.Nattharee 
 CAL.4.Kanokwan 
 CAL.4.Mathulada 
-CL.Trang.KES 
-CL.LotusPattalung 
-CL.Lotuskrabi.KES 
-CL.BigCExtraHatyai.KES 
-CL.Nakhonsithammarat.KES 
-CL.BigCSuratthani.KES 
-CL.LotusSamui 
-CL.Huahin.KES 
-CL.RobinsonRatchaburi.KES 
-CL.BigCMahachai.KES 
-CL.CentralRama3.KES 
-CL.Century.KES 
-CL.MRTsukhumvitKES 
-CL.TheMallNgamwongwan.KES 
-CL.CentralWestGate.KES 
-CL.CentralChiangMai 
-CL.BigCLampang.KES 
-CL.ChiangmaiSahasriphum.KES 
-CL.BigCLamphun.KES 
-CL.Centralkhonkaen 
-CL.Mahasarakham 
-CL.Lotussuphun.KES 
-CL.Rangsit.KES 
-CL.BigCChangwattana 
-CL.CentralRamindra.KES 
-CL.CentralChangwattana.KES 
-CL.TheMallBangkae.KES 
-CL.CentralPinklao.KES 
-CL.BigCAomyai 
-CL.TheMallBangkapi.KES 
-CL.Fashion 
-CL.CentralBangna 
-CL.BigCHuamark.KES 
-CL.Ubonratchathani.KES 
-CL.BigCRoiet.KES 
+CAL.4.Nattharee 
+CAL.4.Wararat 
 CL.Amatacity.KES 
-CL.Rayong.KES 
+CL.BigCAomyai 
+CL.BigCChangwattana 
+CL.BigCExtraHatyai.KES 
+CL.BigCHuamark.KES 
+CL.BigCLampang.KES 
+CL.BigCLamphun.KES 
+CL.BigCLopburi.KES 
+CL.BigCMahachai.KES 
+CL.BigCRoiet.KES 
+CL.BigCSuratthani.KES 
+CL.CentralBangna 
+CL.CentralChangwattana.KES 
+CL.CentralChiangMai 
+CL.Centralkhonkaen 
+CL.CentralPinklao.KES 
+CL.CentralRama3.KES 
+CL.CentralRamindra.KES 
+CL.CentralWestGate.KES 
+CL.Century.KES 
+CL.ChiangmaiSahasriphum.KES 
+CL.Chiangrai.KES 
+CL.Fashion 
+CL.Huahin.KES 
+CL.Kanchanaburi.KES 
+CL.LotusBuangkarn 
+CL.Lotuskrabi.KES 
+CL.LotusPattalung 
+CL.LotusSamui 
+CL.Lotussuphun.KES 
+CL.Mahasarakham 
+CL.MRTsukhumvitKES 
+CL.Nakhonsithammarat.KES 
 CL.Nakornsawan.KES 
 CL.Phetchabun.KES 
-CL.TopsPlazaPhichit 
-CL.BigCLopburi.KES 
+CL.Rangsit.KES 
+CL.Rayong.KES 
+CL.RobinsonRatchaburi.KES 
 CL.SaleTeam 508.ASM 
 CL.Silom.KES 
-CL.Kanchanaburi.KES 
+CL.TheMallBangkae.KES 
+CL.TheMallBangkapi.KES 
+CL.TheMallNgamwongwan.KES 
 CL.TopsplazaPhayao.KES 
-CL.Chiangrai.KES 
-CL.LotusBuangkarn 
-
-
-
-
-https://auth.huaweicloud.com/authui/login.html?service=https%3A%2F%2Fconsole-intl.huaweicloud.com%2Fecm%2F%3FagencyId%3D0ba1d96c168025691f0fc0115379c6ae%26region%3Dap-southeast-2%26locale%3Den-us#/login
-
-hwc28626101
-
-1.Noda 
-2.BP.Supapornk
-3.CM.Saradetch  
-4.CAL.1.Piyachat 
-5.CAL.2.Phornphimon 
-6.CAL.3.Sawitri 
-8.CAL.4.Chanchira 
-9.CAL.4.Somrudee 
-10.CP.Vannapa 
-11.CP.Jirawan 
-12.ITIP.Rawat 
-
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-SUPAPORNK@easybuy.co.th
---
-piyachat@easybuy.co.th
-phornphimonr@easybuy.co.th
-CAL.3.Sawitri <sawitri@easybuy.co.th>
-CM.Saradetch <Saradetch@easybuy.co.th>
-CAL.4.Chanchira <chanchira@easybuy.co.th>
-Vannapa@easybuy.co.th
-Jirawan@easybuy.co.th
-Noda@easybuy.co.th
-Rawat@easybuy.co.th
-somrudee@easybuy.co.th
-
-<!--EndFragment-->
-</body>
-</html>
-[Task Robot.xlsx](https://github.com/yingpreaw/Training/files/14111171/Task.Robot.xlsx)
-
-
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<head>
+CL.TopsPlazaPhichit 
+CL.Trang.KES 
+CL.Ubonratchathani.KES 
 
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
@@ -1169,4 +1121,120 @@ Vannapa@easybuy.co.th
 Jirawan@easybuy.co.th
 Noda@easybuy.co.th
 [Rawat@easybuy.co.th](mailto:Rawat@easybuy.co.th)
-[somrudee@easybuy.co.th](mailto:somrudee@easybuy.co.th)
+[somrudee@easybuy.co.th](mailto:somrudee@easybuy.co.th)<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/p4103005/AppData/Local/Temp/1/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/p4103005/AppData/Local/Temp/1/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Tahoma, sans-serif;
+	mso-font-charset:222;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+BC.Nisa
+--
+OC.Ajchara
+CAL.4.Kannikar
+CAL.4.Kanokwan
+CAL.4.Mathulada
+CAL.4.Nattharee
+CAL.4.Wararat
+CL.Amatacity.KES
+CL.BigCAomyai
+CL.BigCChangwattana
+CL.BigCExtraHatyai.KES
+CL.BigCHuamark.KES
+CL.BigCLampang.KES
+CL.BigCLamphun.KES
+CL.BigCLopburi.KES
+CL.BigCMahachai.KES
+CL.BigCRoiet.KES
+CL.BigCSuratthani.KES
+CL.CentralBangna
+CL.CentralChangwattana.KES
+CL.CentralChiangMai
+CL.Centralkhonkaen
+CL.CentralPinklao.KES
+CL.CentralRama3.KES
+CL.CentralRamindra.KES
+CL.CentralWestGate.KES
+CL.Century.KES
+CL.ChiangmaiSahasriphum.KES
+CL.Chiangrai.KES
+CL.Fashion
+CL.Huahin.KES
+CL.Kanchanaburi.KES
+CL.LotusBuangkarn
+CL.Lotuskrabi.KES
+CL.LotusPattalung
+CL.LotusSamui
+CL.Lotussuphun.KES
+CL.Mahasarakham
+CL.MRTsukhumvitKES
+CL.Nakhonsithammarat.KES
+CL.Nakornsawan.KES
+CL.Phetchabun.KES
+CL.Rangsit.KES
+CL.Rayong.KES
+CL.RobinsonRatchaburi.KES
+CL.SaleTeam 508.ASM
+CL.Silom.KES
+CL.TheMallBangkae.KES
+CL.TheMallBangkapi.KES
+CL.TheMallNgamwongwan.KES
+CL.TopsplazaPhayao.KES
+CL.TopsPlazaPhichit
+CL.Trang.KES
+CL.Ubonratchathani.KES
+OC.Ajchara
+
+
+
+</body>
+
+</html>
