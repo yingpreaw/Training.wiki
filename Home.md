@@ -1,3 +1,26 @@
+Topic ที่ยังคงค้าง รอการ UAT มีดังต่อไปนี้
+R2 Owner
+     👉ZFINF003 (RPA) : Mass Voucher Print Form
+     👉BUSYM / BUSYY
+     👉แปลง Format Textfile จาก AS400 ที่ส่งมาเป็น พ.ศ. ให้เป็น ค.ศ. เพื่อนำข้อมูลเข้า SAP
+
+ITAS Owner
+     👉หน้าจอ สำหรับเพิ่ม Supplier Book Bank <เพิ่ม Mode Upload>
+     👉หน้าจอ สำหรับเพิ่ม Team Branch
+     👉หน้าจอ สำหรับเพิ่ม Business Code
+     👉หน้าจอ สำหรับเพิ่ม  Project Code
+
+Re-UAT เพิ่มเติม หลังจาก Set up เครื่อง RPA ที่ Enviroment UAT เรียบร้อยแล้ว
+1. การ Set up Floder ที่ Siam-file-02 ที่ใช้ในการวางไฟล์ ที่ต้องการให้น้อง BOT หยิบไป Run
+2. หลักการทำงาน ของการ Auto การหยิบไฟล์ หลังจากที่ User วางไฟล์ที่ Siam-file-02 แล้ว
+3. การทำงาน ตามเวลางานของ แต่ละ task ของน้อง BOT
+4. การ Setup config Email หากในอนาคต มีการเปลี่ยนแปลง คนรับ เนื้อเมล์
+5. การ Re-run Task น้อง BOT ต่างๆ ทั้ง กรณีที่น้อง BOT ติดงานอื่นอยู่ และ น้อง BOT กำลังว่างงาน
+
+หมายเหตุ : ในส่วนของการ UAT ในก่อนหน้านี้ เป็นการ UAT Part Logic และ Condition ที่น้อง BOT ทำงานตาม Wficef ที่มีการให้ Requirment กันไปก่อนหน้านี้ค่ะ
+ดังนั้น เพื่อความกระชับเวลา จึงให้ User ทำการ UAT ผ่าน การ Run BOT จาก เครื่อง Dev R2 มาตลอด ค่ะ
+
+
 BC.Nisa 
 OC.Ajchara 
 CAL.4.Kannikar 
