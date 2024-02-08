@@ -1,3 +1,9 @@
+
+[GLJR02_0124.zip](https://github.com/yingpreaw/Training/files/14205348/GLJR02_0124.zip)
+
+
+
+
 gastropoda1999@gmail.com
 
 Topic ที่ยังคงค้าง รอการ UAT มีดังต่อไปนี้
