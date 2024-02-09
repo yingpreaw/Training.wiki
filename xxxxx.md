@@ -1,3 +1,7 @@
+
+[ESB_AfterGolive Report_day_6_20240208.pptx](https://github.com/yingpreaw/Training/files/14220379/ESB_AfterGolive.Report_day_6_20240208.pptx)
+
+
 kittikhunngamwong@gmail.com
 srianan.kamonchanok@gmail.com 
 saranya.chinsor@gmail.com 
