@@ -1,3 +1,32 @@
+ 👉Path ที่ User ใช้ในการวางไฟล์ S:\SAP Accounting System\Accounting
+
+1	ES Request Payment  01022024	
+ 👉01_Expense\01_RequestPayment\01_Input
+2	ES Clear Cash Advance 01022024	
+ 👉01_Expense\02_ClearPayment\01_Input
+11	Perm Accounting (October) 24112023	
+ 👉04_Payroll\01_Input
+12	Temp Accounting (October) 24112023
+ 👉04_Payroll\01_Input
+13	Payroll_WorkingFile_Perm Accounting (October) 24112023	
+ 👉04_Payroll\02_WorkingFiles
+14	01_Mapping_Salary	
+ 👉Config\04_Payroll
+15	XXXXXXXX_Supplier Invoice Chq. Due 1 Jan 2024 AP	
+ 👉05_UploadAP\01_Input
+16	MassAssetTransfer 01052024	
+ 👉06_MassAsset\01_Input
+17	PXXXXXXX_MassPrintVoucher 01052024	
+ 👉07_MassPrint\01_Input
+18	02_ESB_Mapping	
+ 👉Master
+19	03_Holiday	
+ 👉Master
+20	04_Master_Email	
+ 👉Master
+
+
+
  👉Retrieve Master Bank Account
  👉ZFINI007 (RPA) : Interface Expense(ขาเบิก)
  👉ZFINI007 (RPA) : Interface Expense(ขาเคลียร์)
