@@ -1,44 +1,54 @@
 
 S:\SAP Accounting System\Accounting	Ex.Filename	D:\Accounting
-3	SUNRL999	02_AS400\01_Input
-4	SUNIL999	02_AS400\01_Input
-5	SUNPW999	02_AS400\01_Input
-6	SUNHM999	02_AS400\01_Input
-7	SUNPL999	02_AS400\01_Input
-8	SUNPM999	02_AS400\01_Input
-9	SUNPH999	02_AS400\01_Input
-10	SUNLN999	03_Financial\01_Input
-21	GLJR02_0266	02_AS400\01_Input
-22	GNG002_0266_NORMAL	02_AS400\01_Input
-23	GNG002_0266_REVERSE	02_AS400\01_Input
 
 
- 👉Path ที่ User ใช้ในการวางไฟล์ S:\SAP Accounting System\Accounting
+วันที่ ⏰️12.022024 🔥เริ่มตั้งแต่ 12.00 น. เป็นต้นไป  จะมี UAT  ในส่วนของ Oper
+👉การ Set up Folder ที่ Siam-file-02 ที่ใช้ในการวางไฟล์ ที่ต้องการให้น้อง BOT หยิบไป Run
+👉หลักการทำงาน ของการ Auto การหยิบไฟล์ หลังจากที่ User วางไฟล์ที่ Siam-file-02 แล้ว
 
-1	ES Request Payment  01022024	
- 👉01_Expense\01_RequestPayment\01_Input
-2	ES Clear Cash Advance 01022024	
- 👉01_Expense\02_ClearPayment\01_Input
-11	Perm Accounting (October) 24112023	
- 👉04_Payroll\01_Input
-12	Temp Accounting (October) 24112023
- 👉04_Payroll\01_Input
-13	Payroll_WorkingFile_Perm Accounting (October) 24112023	
- 👉04_Payroll\02_WorkingFiles
-14	01_Mapping_Salary	
- 👉Config\04_Payroll
-15	XXXXXXXX_Supplier Invoice Chq. Due 1 Jan 2024 AP	
- 👉05_UploadAP\01_Input
-16	MassAssetTransfer 01052024	
- 👉06_MassAsset\01_Input
-17	PXXXXXXX_MassPrintVoucher 01052024	
- 👉07_MassPrint\01_Input
-18	02_ESB_Mapping	
- 👉Master
-19	03_Holiday	
- 👉Master
-20	04_Master_Email	
- 👉Master
+🚩Concept ในการทำงาน
+1. Path ที่ Oper ใช้ในการวางไฟล์ S:\SAP Accounting System\Accounting
+2. หลังจากวางไฟล์ที่เกี่ยวกับ As400 ทุก Business ไปวางที่ Server Robot 👉02_AS400\01_Input
+    ⭐ตัวอย่าง ชื่อไฟล์	
+    ✅SUNRL999
+    ✅SUNIL999
+    ✅SUNPW999
+    ✅SUNHM999
+    ✅SUNPL999
+    ✅SUNPM999
+    ✅SUNPH999
+3. หลังจากวางไฟล์ที่เกี่ยวกับ Financial ไปวางที่ Server Robot 👉03_Financial\01_Input
+    ⭐ตัวอย่าง ชื่อไฟล์ ✅SUNLN999	
+4. หลังจากวางไฟล์ที่เกี่ยวกับ Data Monthly  ไปวางที่ Server Robot 👉02_AS400\01_Input
+    ⭐ตัวอย่าง ชื่อไฟล์	
+    ✅GLJR02_0266	02_AS400\01_Input
+    ✅GNG002_0266_NORMAL	02_AS400\01_Input
+    ✅GNG002_0266_REVERSE	02_AS400\01_Input
+
+
+3. หลังจากวางไฟล์ที่เกี่ยวกับ Expense ขาเบิก จะ Move file ไปวางที่ Server Robot 👉01_Expense\02_ClearPayment\01_Input
+    ⭐ตัวอย่าง ชื่อไฟล์ ✅ES Clear Cash Advance 01022024	
+4. หลังจากวางไฟล์ที่เกี่ยวกับ Expense ขาเบิก จะ Move file ไปวางที่ Server Robot 👉04_Payroll\01_Input
+    ⭐ตัวอย่าง ชื่อไฟล์ ✅Perm Accounting (October) 24112023	
+5. หลังจากวางไฟล์ที่เกี่ยวกับ Expense ขาเบิก จะ Move file ไปวางที่ Server Robot 👉04_Payroll\01_Input
+    ⭐ตัวอย่าง ชื่อไฟล์ ✅Temp Accounting (October) 24112023
+6. หลังจากวางไฟล์ที่เกี่ยวกับ Expense ขาเบิก จะ Move file ไปวางที่ Server Robot 👉04_Payroll\02_WorkingFiles
+    ⭐ตัวอย่าง ชื่อไฟล์ ✅Payroll_WorkingFile_Perm Accounting (October) 24112023	
+7. หลังจากวางไฟล์ที่เกี่ยวกับ GL Permanent / GL Temporary / Cost Center จะ Move file ไปวางที่ Server Robot 👉Config\04_Payroll
+    ⭐ตัวอย่าง ชื่อไฟล์ ✅01_Mapping_Salary	
+8. หลังจากวางไฟล์ที่เกี่ยวกับ รายการที่ต้องการทำ Upload AP จะ Move file ไปวางที่ Server Robot 👉05_UploadAP\01_Input
+    ⭐ตัวอย่าง ชื่อไฟล์ ✅XXXXXXXX_Supplier Invoice Chq. Due 1 Jan 2024 AP	
+9. หลังจากวางไฟล์ที่เกี่ยวกับ รายการที่ต้องการทำ Mass Asset Transfer จะ Move file ไปวางที่ Server Robot 👉06_MassAsset\01_Input
+    ⭐ตัวอย่าง ชื่อไฟล์ ✅MassAssetTransfer 01052024	
+10. หลังจากวางไฟล์ที่เกี่ยวกับ รายการที่ต้องการทำ Mass Print Voucher จะ Move file ไปวางที่ Server Robot 👉07_MassPrint\01_Input
+    ⭐ตัวอย่าง ชื่อไฟล์ ✅PXXXXXXX_MassPrintVoucher 01052024	
+11. หลังจากวางไฟล์ที่เกี่ยวกับ COA / House Bank / Assignment จะ Move file ไปวางที่ Server Robot  👉Master
+    ⭐ตัวอย่าง ชื่อไฟล์ ✅02_ESB_Mapping	
+12. หลังจากวางไฟล์ที่เกี่ยวกับ วันหยุด จะ Move file ไปวางที่ Server Robot 👉Master
+    ⭐ตัวอย่าง ชื่อไฟล์ ✅03_Holiday	
+13. หลังจากวางไฟล์ที่เกี่ยวกับ Master Emil จะ Move file ไปวางที่ Server Robot 👉Master
+    ⭐ตัวอย่าง ชื่อไฟล์ ✅04_Master_Email	
+
 
 
 
