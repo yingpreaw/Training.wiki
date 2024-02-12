@@ -1,4 +1,13 @@
-
+ 👉Retrieve Master Bank Account
+ 👉ZFINI007 (RPA) : Interface Expense(ขาเบิก)
+ 👉ZFINI007 (RPA) : Interface Expense(ขาเคลียร์)
+ 👉ZFINI002 (RPA) : Interface AS400
+ 👉ZFIN003 (RPA) : Interface Financial
+ 👉ZFINI007 (RPA) : Interface Payroll
+ 👉ZFINI008 (RPA) : Mass Asset Transfer
+ 👉ZFINF003 (RPA) : Mass Voucher Print Form
+ 👉ZFINF001 (RPA) : Upload AP Invoice
+ 👉ZMMC002 (RPA) : Import Purchase Workflow
 [ESB_AfterGolive Report_day_6_20240208.pptx](https://github.com/yingpreaw/Training/files/14220379/ESB_AfterGolive.Report_day_6_20240208.pptx)
 
 
