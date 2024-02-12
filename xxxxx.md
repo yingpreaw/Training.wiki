@@ -1,3 +1,18 @@
+
+S:\SAP Accounting System\Accounting	Ex.Filename	D:\Accounting
+3	SUNRL999	02_AS400\01_Input
+4	SUNIL999	02_AS400\01_Input
+5	SUNPW999	02_AS400\01_Input
+6	SUNHM999	02_AS400\01_Input
+7	SUNPL999	02_AS400\01_Input
+8	SUNPM999	02_AS400\01_Input
+9	SUNPH999	02_AS400\01_Input
+10	SUNLN999	03_Financial\01_Input
+21	GLJR02_0266	02_AS400\01_Input
+22	GNG002_0266_NORMAL	02_AS400\01_Input
+23	GNG002_0266_REVERSE	02_AS400\01_Input
+
+
  👉Path ที่ User ใช้ในการวางไฟล์ S:\SAP Accounting System\Accounting
 
 1	ES Request Payment  01022024	
