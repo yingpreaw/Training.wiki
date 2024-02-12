@@ -4,6 +4,7 @@
 [GLJR02_0124.zip](https://github.com/yingpreaw/Training/files/14205348/GLJR02_0124.zip)
 
 
+[Data Sun as of 31012024.zip](https://github.com/yingpreaw/Training/files/14236020/Data.Sun.as.of.31012024.zip)
 
 
 gastropoda1999@gmail.com
