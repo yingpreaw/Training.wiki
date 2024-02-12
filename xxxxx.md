@@ -1,6 +1,16 @@
+S:\SAP Accounting System\Procurement	Ex.Filename	D:\Procurement
+21		
 
 S:\SAP Accounting System\Accounting	Ex.Filename	D:\Accounting
 
+วันที่ ⏰️12.022024 🔥เริ่มตั้งแต่ 12.00 น. เป็นต้นไป  จะมี UAT  ในส่วนของ Change Control
+👉การ Set up Folder ที่ Siam-file-02 ที่ใช้ในการวางไฟล์ ที่ต้องการให้น้อง BOT หยิบไป Run
+👉หลักการทำงาน ของการ Auto การหยิบไฟล์ หลังจากที่ User วางไฟล์ที่ Siam-file-02 แล้ว
+
+🚩Concept ในการทำงาน
+1. Path ที่ Oper ใช้ในการวางไฟล์ S:\SAP Accounting System\Accounting
+2. หลังจากวางไฟล์ที่เกี่ยวกับ As400 ทุก Business ไปวางที่ Server Robot 👉01_ManageWorkflows\01_Input
+    ⭐ตัวอย่าง ชื่อไฟล์ ✅Data_Workflow_Template
 
 วันที่ ⏰️12.022024 🔥เริ่มตั้งแต่ 12.00 น. เป็นต้นไป  จะมี UAT  ในส่วนของ Oper
 👉การ Set up Folder ที่ Siam-file-02 ที่ใช้ในการวางไฟล์ ที่ต้องการให้น้อง BOT หยิบไป Run
