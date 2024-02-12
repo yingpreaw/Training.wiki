@@ -1,3 +1,10 @@
+เรียน ท่านที่เกี่ยวข้องค่ะ
+
+
+          เนื่องจากตอนนี้ทาง IT มีการ migrate data as400 ทำให้ Job ที่เกี่ยวข้องกับ data Base as400 ไม่สามารถทำการ UAT ได้ในขนาดนี้ ถ้าระบบใช้งานได้ จะดำเนินการแจ้งให้ทำการ UAT อีกครั้งค่ะ 
+
+
+
 S:\SAP Accounting System\Procurement	Ex.Filename	D:\Procurement
 21		
 
