@@ -1,5 +1,7 @@
 import requests
 from bs4 import BeautifulSoup
+[งานนำเสนอ1.pptx](https://github.com/yingpreaw/Training/files/14292040/1.pptx)
+
 
 # URL ของหน้า Wikipedia แฟนฉัน
 url = "https://th.wikipedia.org/wiki/แฟนฉัน"
