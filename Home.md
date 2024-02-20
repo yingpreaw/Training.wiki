@@ -2,3 +2,8 @@
 
 [Filling Order.vpd.pdf](https://github.com/yingpreaw/Training/files/14335252/Filling.Order.vpd.pdf)
 ![messageImage_1708423088893](https://github.com/yingpreaw/Training/assets/117055745/d639815a-297e-4353-ab4f-c8e86306f27a)
+
+
+[Easy Buy_UAT Deliverable Phase 3.pdf](https://github.com/yingpreaw/Training/files/14342923/Easy.Buy_UAT.Deliverable.Phase.3.pdf)
+
+[Easy Buy_Cut_over_Deliverable Phase 4.pdf](https://github.com/yingpreaw/Training/files/14342925/Easy.Buy_Cut_over_Deliverable.Phase.4.pdf)
