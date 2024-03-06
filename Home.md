@@ -1,3 +1,31 @@
+ITUAT-APC-01	 : 	Call Screen , Autodial Process Center
+ITUAT-APC-02	 : 	Call Screen , Autodial Process Center
+ITUAT-AWAPI-02	 : 	UAT SPEED DESKTOP
+ITUAT-AWAPI-03	 : 	Web Gateway (AS400),TransferRealTimeInterfaceAS400_API
+ITUAT-BAPI-01	 : 	Contract API
+ITUAT-BAPI-02	 : 	Contract API
+ITUAT-CAPI-01	 : 	ChangeCust API
+ITUAT-CAPI-02	 : 	ChangeCust API
+ITUAT-CAPI-03	 : 	ChangeCust API
+ITUAT-CAPI-04	 : 	ChangeCust API
+ITUAT-CDBS-01	 : 	Database MSSQL
+ITUAT-DBM-01	 : 	MySQL : Login Center
+ITUAT-DBS-01	 : 	SQL DB : Mobile Customer 
+ITUAT-GAPI-01	 : 	General API
+ITUAT-GAPI-02	 : 	General API
+ITUAT-GAPI-03	 : 	General API
+ITUAT-GAPI-04	 : 	General API
+ITUAT-INET-10	 : 	Web Application : Portal Login, Login Center
+ITUAT-INET-23	 : 	Web Application : SSA (Restful API (VIP)), ITaaS
+ITUAT-INET-25	 : 	Web Application : ITaaS
+ITUAT-INTRA-18	 : 	Web Application : Flag fullfill
+ITUAT-INTRA-30	 : 	Web Application : Self Service
+ITUAT-SSO-01	 : 	Single sign-on
+ITUAT-SSO-02	 : 	Single sign-on
+UAT-DC-02	 : 	DC
+UAT-DC-03	 : 	DC
+
+
 
 https://online.visual-paradigm.com/w/txmhbsyw/diagrams/#diagram:workspace=txmhbsyw&proj=0&id=4&type=Flowchart%2FSwimlaneDiagram
 
