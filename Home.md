@@ -1,3 +1,38 @@
+System Date : 18/01/2024
+ตรวจสอบ Gen Port Process Due 17/01
+ตรวจสอบ Layout + Raw File  Due 17 RL
+
+- Schedule Type : Due
+ทดสอบการโทร Raw File Enterprise
+
+- RL Due 17/01  
+
+ทดสอบการโทร Raw File AS400 
+
+- RL Due 27/12
+- RL/IL/PW/COLS Due 02/01
+
+ตรวจสอบ Filter Outgouing  (CAL.1, CAL.2 ใช้ Filter Outgoing on AS400)
+Prepare Case : แก้ไขเบอร์โทรใน 
+ทั้งที่แบบ Change Tel และ Change Custimer Data
+Check CallScreen 
+    
+- F3=Contract 
+    
+- F5=All Contract 
+    
+- F7=Add Note
+    
+- F10=Calculate
+    
+- F14=Change Tel.
+    
+- F15=Performance
+Oper Dayend Biz  RL, IL, PW 18/01/2024 Open Date 19/01/2024 
+Due 17 RL >> Gen Daily
+
+
+
 ITUAT-APC-01	 : 	Call Screen , Autodial Process Center
 ITUAT-APC-02	 : 	Call Screen , Autodial Process Center
 ITUAT-AWAPI-02	 : 	UAT SPEED DESKTOP
