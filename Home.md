@@ -1,3 +1,12 @@
+
+ทาง R2 ได้มีการ Deploy: ZFINR001: Trial Balance Report (BUSM, BUSY)ในส่วนของ Excel  ขึ้น Test System(UAT) ให้เรียบร้อยแล้วค่ะ
+สามารถทดสอบ Export ข้อมูลได้จาก APP
+ > Trial Balance - BUSM - Trial Balance report - BUSM
+
+หมายเหตุ: ในส่วนของ BUSY หากปรับแก้ไขเรียบร้อยแล้ว จะแจ้งให้ทราบอีกครั้งค่ะ
+
+หากมีข้อสอบถามเพิ่มเติม สามารถสอบถามข้อมูลได้ค่ะ
+
 System Date : 18/01/2024
 ตรวจสอบ Gen Port Process Due 17/01
 ตรวจสอบ Layout + Raw File  Due 17 RL
