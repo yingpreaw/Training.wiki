@@ -1,4 +1,9 @@
 
+[วิธีการ Export ข้อมูล BUSM BUSY.docx](https://github.com/yingpreaw/Training/files/14534479/Export.BUSM.BUSY.docx)
+
+
+[Sample BUSM File.xls](https://github.com/yingpreaw/Training/files/14534480/Sample.BUSM.File.xls)
+
 ทาง R2 ได้มีการ Deploy: ZFINR001: Trial Balance Report (BUSM, BUSY)ในส่วนของ Excel  ขึ้น Test System(UAT) ให้เรียบร้อยแล้วค่ะ
 สามารถทดสอบ Export ข้อมูลได้จาก APP
  > Trial Balance - BUSM - Trial Balance report - BUSM
