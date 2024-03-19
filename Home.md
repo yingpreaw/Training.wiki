@@ -1,4 +1,29 @@
+67020185 : Revise Condition Reject Code SL42
+ทำการขอขยาย UAT ถึงวันที่ 20/03/2024 เพื่อตรวจสอบให้ครบทุกเงื่อนไข เนื่องจาก ปริมาณกรณีที่เกี่ยวข้องในการทดสอบ ค่อนข้างหลายเคส และ การ Key ให้ตก Rank 1 ค่อนข้างยาก
+ทาง IT นำเสนอ ใน fix Program เพื่อทดสอบ ==> ทางผู้ทดสอบยังไม่สะดวกใจให้ Fix Rank 1 ค่ะ
+เงื่อนไขเดิม
+- กรณีลูกค้าใหม่ตก Rank 1 และ Salary น้อยกว่า 10,000 Reject ด้วย Code SL42
+New Customer Rank 1 and Salary < 10,000	Reject
 
+เงื่อนไขใหม่
+- กรณีลูกค้าใหม่ตก Rank 1 และ Salary น้อยกว่า 10,000 และ Business type เท่ากับ 04 
+(Manufacturing) หรือ 05 (Merchant/Department Store) Reject ด้วย Code SL42
+
+ดังนั้นจึงต้องทดสอบ กรณีดังต่อไปนี้
+- กรณีการลำดับการเรียง Code Reject(Reject Code : IL10,SL19,SL42)
+กรณีลูกค้า Rank1 and Salary 9,999 ได้ผล Result = SL42
+กรณีลูกค้า Flag 3 Issuer Rank1 and Salary 9,999 ได้ผล Result = IL10
+กรณีลูกค้า Flag 3 Issuer Rank0 and Salary 9,999 ได้ผล Result = IL10
+กรณีลูกค้า Rank0 and Salary 9,999 ได้ผล Result = SL19
+กรณีลูกค้า Rank0 and Salary 10,000 ได้ผล Result = SL19
+
+- กรณีลูกค้าใหม่ตก Rank 1 และ Salary น้อยกว่า 10,000 
+  และ Business type เท่ากับ 04 (Manufacturing) หรือ 05 (Merchant/Department Store) 
+  จะได้ Reject ด้วย Code SL42
+
+- กรณีลูกค้าใหม่ตก Rank 1 และ Salary น้อยกว่า 10,000 
+  และ Business type ไม่เท่ากับ 04 (Manufacturing) หรือ 05 (Merchant/Department Store) 
+  จะไม่ได้ Reject ด้วย Code SL42
 [วิธีการ Export ข้อมูล BUSM BUSY.docx](https://github.com/yingpreaw/Training/files/14534479/Export.BUSM.BUSY.docx)
 
 
