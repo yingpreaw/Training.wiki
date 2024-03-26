@@ -1,12 +1,11 @@
-To. พี่หมูและน้องอายค่ะ
-
-	เนื่องจาก ตรวจสอบแล้ว พบว่า ข้อมูล OD Term หลังจาก Gen Port Enterprise แล้ว ได้ Port Campaign ไม่สัมพันธ์กับ OD Teem 
-	
-	คาดว่า น่าจะเกิดจาก ขั้นตอนการ Sync OD Term จาก AS400 มายัง Enterprise  ยัง Sync ไม่สมบูรณ์
-
-	ส่งผลให้ OD Term ตอนที่ Get Port ไม่ถูกต้อง
-
-	รบกวน ทำการ Get Port RL Due 27.02.2024 ใหม่อีกครั้งค่ะ
+Gen Refinance [ Due 02/17/ 27 ]	
+ได้ Case by Customer ใกล้เคียงกัน  โดยมีเงื่อนไขการ Gen ดังนี้
+	- เป็นสัญญาที่มี OD Term 2-6 และมีอายุสัญญานับจาก 1st Due >= 18 เดือน
+	- เป็นสัญญาที่มี Principle Balance >= 5*Instalment และมีการชำระเงินเข้ามาใน Port ที่แล้ว
+	- ไม่เป็นสัญญาที่อยู่ในระบบ Legal / Fraud / C.A.L.
+	- ไม่เป็นสัญญาที่มีสัญญาพ่วง HM / HP / สัญญาที่ยัง Un-sign / Vendor Buy Back
+	- ไม่เป็นสัญญาที่มีสัญญาพ่วง RL เป็น due 17 / 27 ที่อยู่ใน Collection Port
+	- ไม่เป็นลูกค้านิติบุคคล
 
 
 
