@@ -1,3 +1,6 @@
+
+![messageImage_1712132546994](https://github.com/yingpreaw/Training/assets/117055745/5c5a9a2d-39c2-4c1f-b2e9-e793f89611ad)
+
 Gen Refinance [ Due 02/17/ 27 ]	
 ได้ Case by Customer ใกล้เคียงกัน  โดยมีเงื่อนไขการ Gen ดังนี้
 	- เป็นสัญญาที่มี OD Term 2-6 และมีอายุสัญญานับจาก 1st Due >= 18 เดือน
