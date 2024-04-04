@@ -1,5 +1,16 @@
-
-![messageImage_1712132546994](https://github.com/yingpreaw/Training/assets/117055745/5c5a9a2d-39c2-4c1f-b2e9-e793f89611ad)
+คู่มือ สำหรับแก้ปัญหา RL Screen  กรณีขึ้น Error : Not Found Contract No. เป็น 0000-0000-0000-0000	
+กรณีขึ้น Error : Not Found Contract No. เป็น 0000-0000-0000-0000	
+ปัญหา เกิดจาก  มีการใช้งาน ID No.  เดียวกันที่หน้าจอ / ระบบอื่น ส่งผลให้ เมื่ออยู่ระหว่างกำลังออก contract ที่ระบบ RL ระบบจึงมีรายการ Transection Lock	
+แนวทางแก้ไข การ End Job ที่ AS400 ที่ค้าง ทิ้ง แล้วทำการ ออก Contract ใหม่อีกครั้ง	
+1	ทำการ Check Status Job ว่ามีการใช้งาน Log Transection Call Interface ที่ Table RLMS44
+SELECT * FROM RLTEST.RLMS44 ORDER BY L4DATE  DESC	
+2	ทำการ Work active Job ที่ AS400 ด้วย คำสั่ง WRKACTJOB
+3	เคาะ ENTER
+4	คลิก F7 เพื่อค้นหาด้วย Number ที่มีปัญหา
+ช่อง String     ใส่เป็นเลข Number ที่มีปัญหา ที่ได้มากจาก RLMS$$	
+ช่อง Colum    ใส่ *NUMBER	
+5	ใส่ 4 เพื่อ End Job  เคาะ Enter
+6	หลังจาก End Job เรียบร้อยแล้ว จะขึ้นข้อความแบบนี้ค่ะ
 
 Gen Refinance [ Due 02/17/ 27 ]	
 ได้ Case by Customer ใกล้เคียงกัน  โดยมีเงื่อนไขการ Gen ดังนี้
