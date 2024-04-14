@@ -1,3 +1,6 @@
+
+[ImproveCustomerRequest_DataFlow.zip](https://github.com/yingpreaw/Training/files/14970977/ImproveCustomerRequest_DataFlow.zip)
+
 คู่มือ สำหรับแก้ปัญหา RL Screen  กรณีขึ้น Error : Not Found Contract No. เป็น 0000-0000-0000-0000	
 กรณีขึ้น Error : Not Found Contract No. เป็น 0000-0000-0000-0000	
 ปัญหา เกิดจาก  มีการใช้งาน ID No.  เดียวกันที่หน้าจอ / ระบบอื่น ส่งผลให้ เมื่ออยู่ระหว่างกำลังออก contract ที่ระบบ RL ระบบจึงมีรายการ Transection Lock	
