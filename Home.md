@@ -38,6 +38,8 @@ F-0037	ตรวจสอบระบบ MOBILE APP: CHANGE DUE
 F-0038	ตรวจสอบระบบ MOBILE APP: UPDATE SALARY
 F-0039	ตรวจสอบระบบ UMAY+: UPDATE SALARY
 F-0040	ตรวจสอบระบบ ECONSENT
+
+
 [ImproveCustomerRequest_DataFlow.zip](https://github.com/yingpreaw/Training/files/14970977/ImproveCustomerRequest_DataFlow.zip)
 
 คู่มือ สำหรับแก้ปัญหา RL Screen  กรณีขึ้น Error : Not Found Contract No. เป็น 0000-0000-0000-0000	
