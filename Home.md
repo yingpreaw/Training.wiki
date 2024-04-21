@@ -1,4 +1,7 @@
 
+![—Pngtree—business office icon pattern decorative_14135513](https://github.com/yingpreaw/Training/assets/117055745/bfb1ff45-9ac5-4d04-a575-f82306b47545)
+
+
 [alestra-powerpoint.zip](https://github.com/yingpreaw/Training/files/15052723/alestra-powerpoint.zip)
 [DA-(01).pptx](https://github.com/yingpreaw/Training/files/15052726/DA-.01.pptx)
 [DA-(02)--Dark.pptx](https://github.com/yingpreaw/Training/files/15052727/DA-.02.--Dark.pptx)
