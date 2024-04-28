@@ -1,4 +1,11 @@
 
+[Phantom PowerPoint Template Dark.pptx](https://github.com/yingpreaw/Training/files/15143033/Phantom.PowerPoint.Template.Dark.pptx)
+[Phantom PowerPoint Template Light.pptx](https://github.com/yingpreaw/Training/files/15143034/Phantom.PowerPoint.Template.Light.pptx)
+
+
+
+
+
 ![—Pngtree—business office icon pattern decorative_14135513](https://github.com/yingpreaw/Training/assets/117055745/bfb1ff45-9ac5-4d04-a575-f82306b47545)
 
 
