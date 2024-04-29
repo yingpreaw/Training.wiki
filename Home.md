@@ -1,3 +1,16 @@
+F-0001	[Auto_Allocate]_ทดสอบ_WalkIn_KeyInStep1_UmayCard	1
+F-0001	[Auto_Allocate]_ทดสอบ_WalkIn_KeyInStep1_VirualCard	4
+
+F-0002	[Auto_Allocate]_ทดสอบ_MobileStaff_ReCheckKeyInStep1	32
+
+
+
+F-0001	New case				16
+F-0007	New case				14
+F-0021	New case				16
+F-0026	New case				8
+F-0037	New case				3
+
 
 [Phantom PowerPoint Template Dark.pptx](https://github.com/yingpreaw/Training/files/15143033/Phantom.PowerPoint.Template.Dark.pptx)
 [Phantom PowerPoint Template Light.pptx](https://github.com/yingpreaw/Training/files/15143034/Phantom.PowerPoint.Template.Light.pptx)
