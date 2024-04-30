@@ -1,3 +1,49 @@
+🚩Update Progress | Hi-Sun Cust Req
+⛳️Function ที่ส่ง SIT แล้ว ทั้งหมด  [5/40]
+F-0002👉 เมนู : Closing Contract	67%
+F-0004👉 เมนู : CAB RCL	73%
+F-0007👉 เมนู : Auto Pay	76%
+F-0020👉 เมนู : Approve Auto Pay	36%
+F-0021👉 เมนู : Approve Cancel Auto Pay
+⛳️Function ที่ยังไม่ได้ส่ง SIT [35/40]
+F-0001👉 เมนู Main menu: HOME
+F-0003👉 เมนู : Change Due Date
+F-0005👉 เมนู : Reissue Card
+F-0006👉 เมนู : Transaction Checkup
+F-0008👉 เมนู : Cancel Auto Pay
+F-0009👉 เมนู : Resend Approve Code
+F-0010👉 เมนู : Request Update Salary
+F-0011👉 เมนู : Update Salary (Interview)
+F-0012👉 เมนู : CANCEL E-STATEMENT
+F-0013👉 เมนู : Resend SMS E-Consent
+F-0014👉 เมนู : Approve Closing Contract
+F-0015👉 เมนู : Approve Change Due
+F-0016👉 เมนู : Approve CAB RCL
+F-0017👉 เมนู : Approve Reissue Card (FULL)
+F-0018👉 เมนู : Approve Reissue Card (APPLY)
+F-0019👉 เมนู : Approve Transaction Checkup
+F-0022👉 เมนู : Approve Update Salary
+F-0023👉 เมนู : APPROVE CANCEL E-STATEMENT
+F-0024👉 เมนู : Inquiry & Report
+F-0025👉 เมนู : Inquiry & Report E-consent
+F-0026👉 เมนู : MANAGE DOCUMENT (CL)
+F-0027👉 เมนู : INQUIRY CHANGE CUSTOMER DATA
+F-0028👉 เมนู : CHANGE ALLOCATE BRANCH
+F-0029👉 เมนู : MANAGE TABLE CONTROL ALLOCATE
+F-0030👉 เมนู : INQUIRY ALL
+F-0031👉 เมนู : INQUIRY NOTMATCH
+F-0032👉 เมนู : Req. Add/Edit Bank Account
+F-0033👉 เมนู : Req. Delete Bank Account
+F-0034👉 เมนู : Approve Add/Edit Bank Account
+F-0035👉 เมนู : Approve Delete Bank Account
+F-0036👉 เมนู : Report Add/Edit/Delete Bank Account
+F-0037👉 เมนู : Mobile App: Change due
+F-0038👉 เมนู : Mobile App: Update salary
+F-0039👉 เมนู : Umay+: Update salary
+F-0040👉 เมนู : Econsent
+
+
+
 F-0001	[Auto_Allocate]_ทดสอบ_WalkIn_KeyInStep1_UmayCard	1
 F-0001	[Auto_Allocate]_ทดสอบ_WalkIn_KeyInStep1_VirualCard	4
 
