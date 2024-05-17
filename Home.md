@@ -1,3 +1,7 @@
+
+![1715917413695](https://github.com/yingpreaw/Training/assets/117055745/1b49f403-121e-4d9b-9475-9d510fd610b5)
+![1715917402386](https://github.com/yingpreaw/Training/assets/117055745/3b2f51f8-f611-4d3c-b5d7-c63f1c6d3d32)
+
 🚩Update Progress | Hi-Sun Cust Req
 ⛳️Function ที่ส่ง SIT แล้ว ทั้งหมด  [5/40]
 F-0002👉 เมนู : Closing Contract	67%
