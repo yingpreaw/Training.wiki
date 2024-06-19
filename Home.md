@@ -1,5 +1,46 @@
 http://172.26.230.73/MngUserAS400/MngAS400User.aspx
 
+
+👉 UAT ผ่านแล้ว 100% [11/24]
+🚩F-0003	Reason Code for Payment Card	100%	
+🚩F-0004	Set Up GV Code & Description	100%	
+🚩F-0015	หน้าจอ Manage Umay+ Web (SMS on Web) : Inquiry SMS/Target	100%
+
+👉 รอทดสอบครบ flow อีกครั้ง [11/24]
+🚩F-0005	Set Up GV Value & Cost per item	96% 
+🚩F-0006	Control Stock by Branch	91% 
+🚩F-0007	Inquiry Stock GV by Branch	75% 
+
+
+👉  มี Defect [11/24]
+🚩F-0002	JD Authorize Menu 14%
+🚩F-0011	Report Control Stock GV 0%
+🚩F-0012	Report Monitor Introducer and GV Redeem 0%
+🚩F-0016	หน้าจอ Manage Umay+ Web (SMS on Web) : Confirm SMS(Verify & Confirm) (Day End) 85%
+
+👉 ยังไม่ได้ส่งเข้า UAT [11/24]
+🚩F-0009	Receive Gift Voucher
+🚩F-0010	[F12] View and Receive Gift Voucher (AS400 RLIGV01)
+🚩F-0013	Day End : Auto SMS MGM :: Gen Target MGM Auto SMS Day End
+🚩F-0017	Telesales : Allocate Port(Campaign)
+🚩F-0018	Telesales : Campaign ใน Campaign DB
+🚩F-0019	Day End :: Telesales Delete Expire Allocate
+🚩F-0020	Qlikview
+🚩F-0021	[F1] All Message
+🚩F-0022	Telesales Campaign (CL)
+🚩F-0023	Transfer Telesales
+🚩F-0024	Day End :: Check Campaign Action
+
+
+👉 ยกเลิก UAT [11/24]
+🚩F-0001	Migrate Data AS400 to Enterprise DB
+เฉพาะ Campaign ใน Phase 2.1 (Campaign Type = ‘MGM’ และ Benefit = ‘GV)"	0%	
+	F-0001: ยกเลิกการ Migrate Data จาก AS400 table CSDB00 ไป Enterprise DB table CustomerCampaign [67040318]
+🚩F-0008	Approve Benefit: GV on RL Screen :: Save Introducer and Calucate GV Amount	0%	
+	ยกเลิก function F-0008: Approve Benefit: GV on RL Screen :: Save Introducer and Calculate GV Amount [67040318]
+🚩F-0014	หน้าจอ Manage Umay+ Web (SMS on Web) : Gen Target/Gen SMS (Day End) 	70%	
+	F-0014: ยกเลิก ในส่วนของข้อ 2) Request Gen Target Campaign & Send SMS (Day End) และ Request Send SMS (Day End) [67040318]
+
 🚩F-0001  โปรแกรม EXE  เพื่อออกแบบรายงานให้กับ ธปท จำนวน 2 รายงาน
           - รายงานข้อมูลสัญญาของสินเชื่อส่วนบุคคลรายสัญญา (PLC)
           - รายงานข้อมูลยอดคงค้างของสินเชื่อส่วนบุคคลรายสัญญา (PLO)
