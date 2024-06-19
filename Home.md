@@ -68,6 +68,8 @@ Update Progress 66100147 CampaignDB > GenData Phase2
 🚩F-0014	หน้าจอ Manage Umay+ Web (SMS on Web) : Gen Target/Gen SMS (Day End) 	70%	
 	F-0014: ยกเลิก ในส่วนของข้อ 2) Request Gen Target Campaign & Send SMS (Day End) และ Request Send SMS (Day End) [67040318]
 
+
+
 🚩F-0001  โปรแกรม EXE  เพื่อออกแบบรายงานให้กับ ธปท จำนวน 2 รายงาน
           - รายงานข้อมูลสัญญาของสินเชื่อส่วนบุคคลรายสัญญา (PLC)
           - รายงานข้อมูลยอดคงค้างของสินเชื่อส่วนบุคคลรายสัญญา (PLO)
