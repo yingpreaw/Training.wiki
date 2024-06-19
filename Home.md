@@ -1,6 +1,6 @@
 http://172.26.230.73/MngUserAS400/MngAS400User.aspx
 
-Update Progress 
+Update Progress 66100147 CampaignDB > GenData Phase2
 👉 UAT ผ่านแล้ว 100% [3/24]
 🚩F-0003 Reason Code for Payment Card 
 🚩F-0004 Set Up GV Code & Description 
