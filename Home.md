@@ -1,4 +1,32 @@
 http://172.26.230.73/MngUserAS400/MngAS400User.aspx
+⛳️ Timeline  66100147 CampaignDB > GenData Phase 2.1
+F-0011 CS Screen :: [F13] Report Control Stock GV
+   👉 19/6/2024 - 21/6/2024
+F-0012 CS Screen :: [F13] Report Monitor Introducer and GV Redeem
+   👉 19/6/2024 - 21/6/2024
+F-0009 CS Screen :: [F13] Receive Gift Voucher
+Key case , approve , AUTO SMS
+   👉 24/6/2024 - 2/7/2024
+F-0010 CS Screen :: [F12] View and Receive Gift Voucher 
+Receive GV ,  Report
+   👉 24/6/2024 - 2/7/2024
+F-0013 Day End : Auto SMS MGM
+   👉 24/6/2024 - 2/7/2024
+F-0005 CS Screen :: [F13] Set Up GV Value & Cost per item 
+Recheck ทั้งหมดหลังการ Receive GV
+   👉 1/7/2024 - 2/7/2024
+F-0006 CS Screen :: [F13] Control Stock by Branch
+   👉 1/7/2024 - 2/7/2024
+F-0007 CS Screen :: [F13] Inquiry Stock GV by Branch
+   👉 1/7/2024	2/7/2024
+F-0023 ตรวจสอบ Transfer Telesales
+   👉 1/7/2024 - 2/7/2024
+F-0024 ตรวจสอบ Day End :: Check Campaign Action
+   👉 1/7/2024 - 2/7/2024
+F-0020 Qlikview
+   👉 3/7/2024 - 4/7/2024
+
+
 
 Update Progress 66100147 CampaignDB > GenData Phase2
 👉 UAT ผ่านแล้ว 100% [3/24]
