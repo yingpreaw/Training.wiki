@@ -1,3 +1,17 @@
+F-0001 แก้ไขรายการบางส่วนใน BRD_CampaignDB-GenData_Phase2.1 0%	
+F-0002 หน้าจอ CS Screen – [F1] All Message	32% DF - Gen Target
+F-0003 หน้าจอ Telesales : Allocate Port(Campaign) 0% DF - Gen Target	
+F-0004 หน้าจอ Telesales : Allocate Port Inquiry 0% DF - Gen Target	
+F-0005 หน้าจอ Telesales : Campaign	0% DF - Gen Target		
+F-0006 หน้าจอ Customer List เมนู Telesales Campaign (CL) 	0% DF - Gen Target
+F-0007 Transfer Telesales 0%	DF - Gen Target	
+F-0008 Day End: Telesales Delete Expire Allocate	44%	
+F-0009 หน้าจอ Manage Umay+ Web (SMS on Web) : Gen Target/Gen SMS (Day End) 27% DEFECTS
+F-0010 Day End: Check Campaign Action 0%	
+F-0012 Dashboard 28% Defects
+F-0013 Day End: Calculate Special MGM GV	0%	
+
+
 http://172.26.230.73/MngUserAS400/MngAS400User.aspx
 ⛳️ Timeline  66100147 CampaignDB > GenData Phase 2.1
 F-0011 CS Screen :: [F13] Report Control Stock GV
