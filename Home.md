@@ -1,3 +1,12 @@
+เรียน ทุกท่าน 
+
+            แจ้งงดใช้งาน D104KPLM (LIB10) and ITUAT-HSQL-01,02 
+            ในวันที่ 21/06/2024 – 28/06/2024 รายละเอียดตามด้านล่าง
+            เพื่อทำการ Prepare data สำหรับ UAT Migrate AS400 HISUN 
+                
+                ** ฝากแจ้ง น้องๆในทีมด้วยนะคะ **
+
+
 F-0001 แก้ไขรายการบางส่วนใน BRD_CampaignDB-GenData_Phase2.1 0%	
 F-0002 หน้าจอ CS Screen – [F1] All Message	32% DF - Gen Target
 F-0003 หน้าจอ Telesales : Allocate Port(Campaign) 0% DF - Gen Target	
