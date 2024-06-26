@@ -1,3 +1,5 @@
+https://uat-grader.ndid.co.th:19443/grader/web/member/dashboard
+
 เรียน ทุกท่าน 
 
             แจ้งงดใช้งาน D104KPLM (LIB10) and ITUAT-HSQL-01,02 
