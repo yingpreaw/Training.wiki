@@ -1,3 +1,7 @@
+
+[สเปรดชีตไม่มีชื่อ.xlsx](https://github.com/user-attachments/files/16923037/default.xlsx)
+
+
 ..
 [Untitled spreadsheet (2).xlsx](https://github.com/user-attachments/files/16106445/Untitled.spreadsheet.2.xlsx)
 
