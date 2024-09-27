@@ -3,6 +3,7 @@
 
 [สเปรดชีตไม่มีชื่อ.xlsx](https://github.com/user-attachments/files/16923037/default.xlsx)
 
+![Capture](https://github.com/user-attachments/assets/c4774548-b630-4207-b024-a6f03e90c676)
 
 ..
 [Untitled spreadsheet (2).xlsx](https://github.com/user-attachments/files/16106445/Untitled.spreadsheet.2.xlsx)
