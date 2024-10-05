@@ -1,4 +1,9 @@
 
+[สเปรดชีตไม่มีชื่อ (1).xlsx](https://github.com/user-attachments/files/17266957/1.xlsx)
+
+
+
+
 ![554498](https://github.com/user-attachments/assets/c9bedee3-2504-462a-b19e-611cd0bed352)
 
 [สเปรดชีตไม่มีชื่อ.xlsx](https://github.com/user-attachments/files/16923037/default.xlsx)
