@@ -1,5 +1,9 @@
 
-[สเปรดชีตไม่มีชื่อ (3).xlsx](https://github.com/user-attachments/files/18082222/3.xlsx)
+[สเปรด
+[Uplifting-IT-Capabilities-A-Plan-for-Talent-and-Well-being.pptx](https://github.com/user-attachments/files/18327322/Uplifting-IT-Capabilities-A-Plan-for-Talent-and-Well-being.pptx)
+
+
+ชีตไม่มีชื่อ (3).xlsx](https://github.com/user-attachments/files/18082222/3.xlsx)
 
 
 🚩 Update ผู้ถือครองล่าสุด as of 24 May 2024
