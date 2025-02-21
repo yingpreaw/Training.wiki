@@ -1,6 +1,9 @@
 
 [สเปรดชีตไม่มีชื่อxxxx.xlsx](https://github.com/user-attachments/files/18732216/xxxx.xlsx)
 
+
+![45255](https://github.com/user-attachments/assets/c0b610f9-3050-4e75-9f21-a96d48f09900)
+
 [สเปรด
 [Uplifting-IT-Capabilities-A-Plan-for-Talent-and-Well-being.pptx](https://github.com/user-attachments/files/18327322/Uplifting-IT-Capabilities-A-Plan-for-Talent-and-Well-being.pptx)
 
