@@ -1,3 +1,147 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>UAT TEAM ถึงพี่โต้ง</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@400;600&display=swap');
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Kanit', sans-serif;
+      background-color: #fffdf7;
+    }
+    .page {
+      width: 11.69in;
+      height: 8.27in;
+      padding: 0.19in 0.19in 0.19in 1.5in; /* ขอบซ้าย 1.5 นิ้ว */
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 6px;
+    }
+
+    .logo {
+      height: 58px;
+    }
+
+    .title-group {
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 24px;
+      color: #c74444;
+      margin: 0;
+      font-weight: 600;
+    }
+
+    h2 {
+      font-size: 14px;
+      color: #444;
+      margin: 4px 0 0 0;
+    }
+
+    .content {
+      display: flex;
+      gap: 20px;
+      flex: 1;
+      overflow: hidden;
+    }
+
+    .left {
+      flex: 0 0 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .left img {
+      width: 100%;
+      max-height: 95%;
+      border-radius: 12px;
+      border: 4px solid #f7cfae;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    }
+
+    .right {
+      flex: 0 0 45%;
+      display: grid;
+      grid-template-rows: repeat(5, 1fr);
+      gap: 6px;
+    }
+
+    .box {
+      background: #fff8ec;
+      border: 1px solid #e7c5a3;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13px;
+      line-height: 1.4;
+      box-shadow: 1px 1px 3px rgba(0,0,0,0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .name {
+      font-weight: 600;
+      color: #d1694a;
+      font-size: 13.5px;
+      margin-bottom: 4px;
+    }
+
+    footer {
+      font-size: 10.5px;
+      color: #aaa;
+      text-align: center;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- โลโก้ + หัวเรื่อง -->
+    <div class="header">
+      <img class="logo" src="https://www.easybuy.co.th/images/easy_buy_0029_Logo.png" alt="EasyBuy Logo">
+      <div class="title-group">
+        <h1>จากใจพวกเรา UAT TEAM 💖</h1>
+        <h2>แด่พี่โต้ง หัวหน้าที่ทั้งใจดี ใจเย็น และใจถึงที่สุด!</h2>
+      </div>
+    </div>
+
+    <!-- รูป + ข้อความอวยพร -->
+    <div class="content">
+      <div class="left">
+        <img src="https://github.com/user-attachments/assets/7f9f7f50-50a2-4d0d-8ab7-4e46c523007b" alt="พี่โต้ง">
+      </div>
+      <div class="right">
+        <div class="box"><div class="name">น้องเปรี้ยว</div>พี่โต้งคือแรงบันดาลใจในการเป็นหัวหน้าที่ดี ที่ช่วยพาทุกคนไปสู่ความสำเร็จ ขอบคุณสำหรับการสนับสนุนและคำแนะนำที่มีค่าค่ะ 💖</div>
+        <div class="box"><div class="name">น้องปุ๋ย</div>พี่โต้งคือแรงบันดาลใจให้พวกเราเติบโตและพัฒนาในทุกๆ วัน ขอบคุณสำหรับการเป็นผู้นำที่ยอดเยี่ยมค่ะ</div>
+        <div class="box"><div class="name">น้องเตริ์ก</div>ขอแสดงความยินดีกับการเกษียณครับ ขอให้พี่มีความสุขและสุขภาพแข็งแรงครับ❤️</div>
+        <div class="box"><div class="name">น้องสมาร์ท</div>ถึงจะไม่มีโอกาสได้เรียนรู้งานจากพี่โต้งโดยตรง รู้สึกเป็นเกียรติที่ได้เริ่มต้นงานในช่วงที่พี่ยังอยู่ครับ 😊</div>
+        <div class="box"><div class="name">น้องต๊อบ</div>ขอให้พี่มีแต่ความสุขและความสำเร็จในทุกๆ ก้าวครับ 🌷</div>
+      </div>
+    </div>
+
+    <footer></footer>
+  </div>
+</body>
+</html>
+
+
+
+
 
 ![603169](https://github.com/user-attachments/assets/7f9f7f50-50a2-4d0d-8ab7-4e46c523007b)
 
