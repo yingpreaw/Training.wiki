@@ -1,4 +1,7 @@
 
+[AI-Speech minning_RCT EX.Rule Set Info.xlsx](https://github.com/user-attachments/files/29626564/AI-Speech.minning_RCT.EX.Rule.Set.Info.xlsx)
+
+
 [เนื้อหาหลักสูตร ITG Professional Standard 30 Days.pdf](https://github.com/user-attachments/files/29626013/ITG.Professional.Standard.30.Days.pdf)
 
 
