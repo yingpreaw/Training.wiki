@@ -1,4 +1,8 @@
 
+[AI_Speech_Mining_GSU_Calculate_based_on_ESB_POC.zip](https://github.com/user-attachments/files/30040736/AI_Speech_Mining_GSU_Calculate_based_on_ESB_POC.zip)
+
+
+
 [AI_Evaluation_Master_Spec_C01_C03_for_RCT_ESB_Review.xlsx](https://github.com/user-attachments/files/29834871/AI_Evaluation_Master_Spec_C01_C03_for_RCT_ESB_Review.xlsx)
 
 
